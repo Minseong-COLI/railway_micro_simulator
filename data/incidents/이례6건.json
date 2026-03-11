@@ -1,0 +1,76 @@
+{
+  "description": "",
+  "incidents": [
+    {
+      "id": "INC_001",
+      "type": "EMERGENCY_STOP",
+      "trigger_time": "2025-03-06T05:45:00",
+      "duration_seconds": 3000.0,
+      "description": "A0001 비상정차 (승객 비상벨) - 50분간 정지",
+      "target_train": "A0001",
+      "target_tc": null,
+      "target_tcs": [],
+      "speed_factor": 0.5
+    },
+    {
+      "id": "INC_003",
+      "type": "SPEED_RESTRICT",
+      "trigger_time": "2025-03-06T15:30:00",
+      "duration_seconds": 7800.0,
+      "description": "선로 보수 구간 서행 (50% 속도) - 130분간",
+      "target_train": null,
+      "target_tc": null,
+      "target_tcs": [
+        "E_T_2053",
+        "E_T_2057A",
+        "E_T_2057B",
+        "E_T_2057C"
+      ],
+      "speed_factor": 0.5
+    },
+    {
+      "id": "INC_MMG6AIIW",
+      "type": "TC_FAULT",
+      "trigger_time": "2025-03-06T12:00",
+      "duration_seconds": 7200.0,
+      "description": "궤도 긴급 공사",
+      "target_train": null,
+      "target_tc": "E_T_2056B",
+      "target_tcs": [],
+      "speed_factor": 0.5
+    },
+    {
+      "id": "INC_MMH1V2TS",
+      "type": "EMERGENCY_STOP",
+      "trigger_time": "2025-03-06T18:00:00",
+      "duration_seconds": 3600.0,
+      "description": "열차고장",
+      "target_train": "A0108",
+      "target_tc": null,
+      "target_tcs": [],
+      "speed_factor": 0.5
+    },
+    {
+      "id": "INC_MMHKKCCS",
+      "type": "EMERGENCY_STOP",
+      "trigger_time": "2025-03-06T23:00:00",
+      "duration_seconds": 3600.0,
+      "description": "비상정차",
+      "target_train": "A0064",
+      "target_tc": null,
+      "target_tcs": [],
+      "speed_factor": 0.5
+    },
+    {
+      "id": "INC_MMHOG5GU",
+      "type": "TC_FAULT",
+      "trigger_time": "06:00:00",
+      "duration_seconds": 3600.0,
+      "description": "",
+      "target_train": null,
+      "target_tc": "E_T_1213B",
+      "target_tcs": [],
+      "speed_factor": 0.5
+    }
+  ]
+}

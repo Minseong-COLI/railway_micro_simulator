@@ -1,0 +1,65 @@
+# =============================================================
+# GPU Dockerfile for Railway Micro Simulator Web Service
+# Uses NVIDIA CUDA base image + full PyTorch with GPU support
+# =============================================================
+
+# --- Stage 1: Build frontend ---
+FROM node:20-slim AS frontend-builder
+
+WORKDIR /build/frontend
+COPY web/frontend/package.json web/frontend/package-lock.json* ./
+RUN npm ci --ignore-scripts 2>/dev/null || npm install
+COPY web/frontend/ ./
+RUN npm run build
+
+
+# --- Stage 2: Python runtime with CUDA ---
+FROM nvidia/cuda:12.1.0-cudnn8-runtime-ubuntu22.04
+
+WORKDIR /app
+
+# Install Python 3.11
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.11 python3.11-venv python3-pip \
+    && ln -sf /usr/bin/python3.11 /usr/bin/python3 \
+    && ln -sf /usr/bin/python3.11 /usr/bin/python \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Python deps (web backend)
+COPY web/backend/pyproject.toml /app/web/backend/
+RUN pip install --no-cache-dir \
+    fastapi>=0.109.0 \
+    "uvicorn[standard]>=0.27.0" \
+    pydantic>=2.0.0
+
+# Install simulator deps (PyTorch with CUDA)
+COPY requirements.txt /app/
+RUN pip install --no-cache-dir \
+    torch --index-url https://download.pytorch.org/whl/cu121 \
+    && pip install --no-cache-dir numpy holidayskr
+
+# Copy simulator source & data
+COPY src/ /app/src/
+COPY data/ /app/data/
+COPY rawdata/ /app/rawdata/
+COPY main.py /app/
+COPY prediction_model/ /app/prediction_model/
+
+# Copy web backend
+COPY web/backend/ /app/web/backend/
+
+# Copy built frontend from stage 1
+COPY --from=frontend-builder /build/frontend/dist /app/web/frontend/dist
+
+# Ensure directories exist
+RUN mkdir -p /app/data/incidents /app/output
+
+WORKDIR /app/web/backend
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV PORT=8000
+
+EXPOSE 8000
+
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

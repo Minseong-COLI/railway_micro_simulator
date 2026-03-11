@@ -1,0 +1,13 @@
+[project]
+name = "micro-simulator-web"
+version = "0.1.0"
+description = "Railway micro simulator web service"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+serve = "uvicorn app.main:app --reload --port 8000"

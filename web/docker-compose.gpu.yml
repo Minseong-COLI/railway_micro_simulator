@@ -1,0 +1,30 @@
+# GPU server variant — requires NVIDIA Container Toolkit
+# Usage: docker compose -f docker-compose.gpu.yml up -d --build
+#
+# Prerequisites:
+#   - NVIDIA driver installed on host
+#   - nvidia-container-toolkit installed
+#     (Ubuntu: apt install nvidia-container-toolkit && systemctl restart docker)
+#   - Verify: docker run --rm --gpus all nvidia/cuda:12.1.0-base-ubuntu22.04 nvidia-smi
+
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: web/Dockerfile.gpu
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      - PORT=8000
+      - NVIDIA_VISIBLE_DEVICES=all
+    volumes:
+      - ../data/incidents:/app/data/incidents
+      - ../output:/app/output
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    restart: unless-stopped

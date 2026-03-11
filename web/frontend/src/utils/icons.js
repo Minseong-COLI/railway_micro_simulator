@@ -1,0 +1,43 @@
+/**
+ * Centralized icon management.
+ * All icons imported from lucide-react are re-exported here.
+ * To swap icon library, change imports in this file only.
+ */
+export {
+  Play,
+  Square,
+  Trash2,
+  Plus,
+  Save,
+  FolderOpen,
+  ChevronDown,
+  ChevronRight,
+  ChevronUp,
+  ChevronLeft,
+  Train,
+  AlertTriangle,
+  AlertCircle,
+  Clock,
+  MapPin,
+  Settings,
+  BarChart3,
+  FileText,
+  Pause,
+  SkipForward,
+  SkipBack,
+  Search,
+  X,
+  Menu,
+  Loader2,
+  Download,
+  Filter,
+  Eye,
+  EyeOff,
+  Info,
+  RefreshCw,
+  Zap,
+  Activity,
+  Sun,
+  Moon,
+  GripHorizontal,
+} from 'lucide-react';

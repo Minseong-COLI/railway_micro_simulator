@@ -1,0 +1,16 @@
+node_modules
+frontend/dist
+frontend/.vite
+__pycache__
+*.pyc
+.git
+output
+output_baseline
+output_incidents
+temp
+tests
+rawdata/*.zip
+doc
+plan
+*.pptx
+*.pdf

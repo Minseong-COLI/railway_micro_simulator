@@ -1,0 +1,6830 @@
+{
+  "010000_TK_10T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_11T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_12T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_13T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_14T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_1T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_2T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_3T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_4T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_5T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_6T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_7T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_8T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "010000_TK_9T": {
+    "station": "서울",
+    "type": "PLATFORM"
+  },
+  "011668_TK_10T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_11T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_12T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_13T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_14T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_15T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_1T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_2T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_3T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_4T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_5T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_6T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_7T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_8T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "011668_TK_9T": {
+    "station": "대전",
+    "type": "PLATFORM"
+  },
+  "013189_TK_1T": {
+    "station": "서대구",
+    "type": "PLATFORM"
+  },
+  "013189_TK_2T": {
+    "station": "서대구",
+    "type": "PLATFORM"
+  },
+  "013189_TK_3T": {
+    "station": "서대구",
+    "type": "PLATFORM"
+  },
+  "013189_TK_4T": {
+    "station": "서대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_10T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_11T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_12T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_13T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_14T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_15T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_16T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_17T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_18T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_19T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_1T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_2T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_3T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_4T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_5T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_6T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_7T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_8T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013271_TK_9T": {
+    "station": "동대구",
+    "type": "PLATFORM"
+  },
+  "013395_TK_3T": {
+    "station": "경산",
+    "type": "PLATFORM"
+  },
+  "013395_TK_4T": {
+    "station": "경산",
+    "type": "PLATFORM"
+  },
+  "013395_TK_5T": {
+    "station": "경산",
+    "type": "PLATFORM"
+  },
+  "013395_TK_6T": {
+    "station": "경산",
+    "type": "PLATFORM"
+  },
+  "013395_TK_7T": {
+    "station": "경산",
+    "type": "PLATFORM"
+  },
+  "013841_TK_3T": {
+    "station": "밀양",
+    "type": "PLATFORM"
+  },
+  "013841_TK_4T": {
+    "station": "밀양",
+    "type": "PLATFORM"
+  },
+  "013841_TK_5T": {
+    "station": "밀양",
+    "type": "PLATFORM"
+  },
+  "013841_TK_6T": {
+    "station": "밀양",
+    "type": "PLATFORM"
+  },
+  "013841_TK_7T": {
+    "station": "밀양",
+    "type": "PLATFORM"
+  },
+  "014150_TK_10T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_1T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_2T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_3T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_4T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_5T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_6T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_7T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_8T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014150_TK_9T": {
+    "station": "물금",
+    "type": "PLATFORM"
+  },
+  "014281_TK_2T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "014281_TK_3T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "014281_TK_4T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "014281_TK_5T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "014281_TK_6T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "014281_TK_7T": {
+    "station": "구포",
+    "type": "PLATFORM"
+  },
+  "E_T_0157": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_0250": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_0303": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0357A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0357B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0402": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_0403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0406A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0406B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0415C": {
+    "station": "광명",
+    "type": "INTERSTATION"
+  },
+  "E_T_0417A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417D": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0417E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417G": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0417H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0417J": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0420": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0424": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0426A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0426B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0428A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0428B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0430A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0430B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0430C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0433C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0433D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0433E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0435A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0435B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0437A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0437B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0439": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448C": {
+    "station": "광명",
+    "type": "INTERSTATION"
+  },
+  "E_T_0448D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448F": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0448G": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448J": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0448K": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0448L": {
+    "station": "광명",
+    "type": "PLATFORM"
+  },
+  "E_T_0456A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0456B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0457": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0515A": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0515B": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0515C": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0515D": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0528": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0530": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0533A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0533B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0533C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0533D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0533E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0535A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0535B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0535D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0535E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0537A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0537B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0539": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0550G": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0556A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0556B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0557A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0557B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0568": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0573A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0573B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0573C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0576A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0576B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0576C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0576D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0576E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0577A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0577B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0582A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0582B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0585": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0588A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0588B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0589": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0602": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0603A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0603B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0610": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0611A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0611B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0614": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0623": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0626A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0626B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0627": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0630A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0630B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0635": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0638A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0638B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0639A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0639B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0644": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0645A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0645B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0656": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0657": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0660A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0660B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0703A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0703B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0703C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0706": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0715A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0715B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0715C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0715D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0715E": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0728": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0730A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0730B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0730C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0733A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0733B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0733C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0733D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0735": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0746A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0746B": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0756A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0756B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0756C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0756D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0756E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0757": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0762A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0762B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0763A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0763B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0772A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0772B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0773": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0776A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0776B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0777": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0781A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0781B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0784A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0784B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0801A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0801B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0804": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0805A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0805B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0808": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0811A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0811B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0814": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0815A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0815B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0818": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0821": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0826A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0826B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0829": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0833A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0833B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0836A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0836B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0841A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0841B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0844A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0844B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0848": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0851": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0853": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0856A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0856B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0858": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0902A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0902B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0903F": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0903G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0928": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0930A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0930B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0930C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0933A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0933B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0935": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0956A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0956B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0956C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0956D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0956E": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0956F": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_0957A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0957B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0962": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0963A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0963B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0966": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0967A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0967B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0972": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0973": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0982A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0982B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_0983": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1102A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1102B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1103A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1103B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1103C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1103D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1103E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1115A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1115B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1115C": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1115D": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1115E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1115F": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1126": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1128A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1128B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1130A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1130B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1130C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1130D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1130E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1133A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1133B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1133C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1133D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1133E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1135": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1137": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1156G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1156H": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1157A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1157B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1166A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1166B": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1167": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1170A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1170B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1173A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1173B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1174": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1177": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1179": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1202": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1203A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1203B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1203C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1205": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1213A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1213B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1213C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1213D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1256A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1256B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1256C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1256D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1257A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1257B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1304A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1304B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1305A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1305B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1312": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1313": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1322A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1322B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1323A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1323B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1326A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1326B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1327A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1327B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1334A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1334B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1335A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1335B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1338": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1341": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1346A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1346B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1347": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1352A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1352B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1353A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1353B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1358": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1361": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1366A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1366B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1402A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1402B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1406": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1407A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1407B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1412": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1418": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1420": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1421A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1421B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1424": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1425A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1425B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1502A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1502B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1503A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1503B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1515F": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1528A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1528B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1530A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1530B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1530C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1533A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1533B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1533C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1533D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1535": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_1556H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556J": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556K": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1556L": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1557A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1557B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1564A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1564B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1569A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1569B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1572A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1572B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1602": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1603A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1603B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1603C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1603D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1603E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1656A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1656B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1656C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1656D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1657A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1657B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1703A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1703B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1703C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1713": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1749A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1749B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1756F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1802A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1802B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1803A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1803B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1806A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1806B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1807A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1807B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1810A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1810B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1811A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1811B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1814A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1814B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1815": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1827A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1827B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1830A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1830B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1833": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1836A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1836B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1837A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1837B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1840A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1840B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1845": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1848A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1848B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1849": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1852A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1852B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1853A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1853B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1858A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1858B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1861A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1861B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1864": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1867": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1870A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_1870B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2002A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2002B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2003A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2003B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2003C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015C": {
+    "station": "천안아산",
+    "type": "INTERSTATION"
+  },
+  "E_T_2015D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015G": {
+    "station": "천안아산",
+    "type": "PLATFORM"
+  },
+  "E_T_2015H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2015J": {
+    "station": "천안아산",
+    "type": "PLATFORM"
+  },
+  "E_T_2026": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2028A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2028B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2028C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2030G": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2033A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2033B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2033C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2033D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2035A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2035B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2035C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2037": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048C": {
+    "station": "천안아산",
+    "type": "INTERSTATION"
+  },
+  "E_T_2048D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048G": {
+    "station": "천안아산",
+    "type": "PLATFORM"
+  },
+  "E_T_2048H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2048J": {
+    "station": "천안아산",
+    "type": "PLATFORM"
+  },
+  "E_T_2053": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2056A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2056B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2057A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2057B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2202": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2205A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2205B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2208A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2208B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2211": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2214A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2214B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2215": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2218A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2218B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2221A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2221B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2223": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2226A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2226B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2227": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2230A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2230B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2231A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2231B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2236A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2236B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2237A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2237B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2240": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2243A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2243B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2246A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2246B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2247A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2247B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2250A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2250B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2253": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2258A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2258B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2259": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2264A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2264B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2265A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2265B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2402": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2403C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2403D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2406A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2406B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2415H": {
+    "station": "오송",
+    "type": "PLATFORM"
+  },
+  "E_T_2415J": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415K": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2415L": {
+    "station": "오송",
+    "type": "PLATFORM"
+  },
+  "E_T_2415M": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415N": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415P": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2415Q": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2415R": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2415S": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2422": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2424A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2424B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2426": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2428A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2428B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2428C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2428D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2430A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2430B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2430C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2430D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2433C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2433D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2433E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2435A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2435B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2437": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2439A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2439B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2441A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2441B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2441C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448C": {
+    "station": "오송",
+    "type": "INTERSTATION"
+  },
+  "E_T_2448D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448F": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2448G": {
+    "station": "오송",
+    "type": "PLATFORM"
+  },
+  "E_T_2448H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2448J": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2448K": {
+    "station": "오송",
+    "type": "PLATFORM"
+  },
+  "E_T_2453A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2453B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2456A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2456B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2456C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2466G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2466H": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_2467A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2467B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2502A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2502B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2503A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2503B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2506A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2506B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2507A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2507B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2512A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2512B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2513A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2513B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2516A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2516B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2517A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2517B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2522A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2522B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2523A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2523B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2526A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2526B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2527A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2527B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2530A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2530B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2601A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2601B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2604A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2604B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2607A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2607B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2610A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2610B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2611A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2611B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2614": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2617": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2620A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2620B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2623A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2623B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2630A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2630B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2631A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2631B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2634": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2635A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2635B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2638": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2641A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2641B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2644": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2648": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2651A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2651B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2656": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2657A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2657B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2660": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2661": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2666A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2666B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2667": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2802A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2802B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2803A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2803B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2813A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2813B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2856A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2856B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2856C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2856D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2857": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2859": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2860A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2860B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2861": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_2862": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_2863A": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_2863B": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_2864": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_2902": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_3357A": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_3357B": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_3401": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3404A": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_3404B": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_3405": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3408": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3411": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3414A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3414B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3418A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3418B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3421": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3424A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3424B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3425": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3428A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3428B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3431": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3434A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3434B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3435A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3435B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3610A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3610B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3611A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3611B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3616": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3617A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3617B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3620": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3624": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3625A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3625B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3627": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3630A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3630B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3633A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3633B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3636A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3636B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3637": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3640A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3640B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3643": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3646A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3646B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3647": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3703A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3703B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3703C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3703D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3756A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3756B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3756C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3756D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3757A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3757B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3902B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3903A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3903B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3906A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3906B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3907A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3907B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3912A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3912B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3913A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3913B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3916A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3916B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3917A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3917B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3922A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3922B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3923A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3923B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3926A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3926B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3927A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_3927B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4002A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4002B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4003A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4003B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4003C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4003D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4005": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4056A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4056B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4056C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4056D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4057A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4057B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4102A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4102B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4103G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_4128": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4130B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4130C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4130D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4130E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4133F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4135": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4140": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4142": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4144": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4146": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4148": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4150": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4156G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_4157A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4157B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4202A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4202B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4203": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4206A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4206B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4209": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4214A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4214B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4215": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4221": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4224A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4224B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4229": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4232A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4232B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4235": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4239": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4244A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4244B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4245": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4250A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4250B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4302A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4302B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4303A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4303B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4306A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4306B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4307A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4307B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4312A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4312B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4313A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4313B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4316A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4316B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4317A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4317B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4322A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4322B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4323A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4323B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4326A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4326B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4327A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4327B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4332A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4332B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4333A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4333B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4401A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4401B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4405A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4405B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4408": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4412": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4413A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4413B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4418A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4418B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4419A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4419B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4422": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4423A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4423B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4428": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4429A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4429B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4432": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4438": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4441A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4441B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4444": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4448": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4452": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4453A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4453B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4456": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4457A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4457B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4460": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4602A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4602B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4603A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4603B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4605": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4615A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4615B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4615C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4656A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4656B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4656C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4656D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4657A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4657B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4703A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4703B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4703C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4703D": {
+    "station": "김천구미",
+    "type": "INTERSTATION"
+  },
+  "E_T_4703E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4703F": {
+    "station": "김천구미",
+    "type": "PLATFORM"
+  },
+  "E_T_4728": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4730A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4730B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4730C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4733A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4733B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4733C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4735": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4756A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4756B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4756C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4756D": {
+    "station": "김천구미",
+    "type": "INTERSTATION"
+  },
+  "E_T_4756E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4756F": {
+    "station": "김천구미",
+    "type": "PLATFORM"
+  },
+  "E_T_4757A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4757B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4804A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4804B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4805A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4805B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4810": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4811": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4816A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4816B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4817": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4842A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4842B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4843": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4847": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4850A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4850B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4853": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4858A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4858B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4859A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4859B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4864": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4865A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4865B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4868": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4873A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4873B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4876": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4880": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4881A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4881B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4884": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4888": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4889A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4889B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4892": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4902A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4902B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4903A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4903B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4903C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4903D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4956A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4956B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4956C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4956D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4957A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_4957B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5002A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5002B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5003A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5003B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5003C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5015A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5015B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5015C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5056A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5056B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5056C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5056D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5056E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5102A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5102B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5103A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5103B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5106A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5106B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5107A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5107B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5112A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5112B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5113A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5113B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5116A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5116B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5117A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5117B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5122A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5122B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5123A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5123B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5126A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5126B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5127A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5127B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5202A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5202B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5357A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5357B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5401A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5401B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5404A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5404B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5407": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5412A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5412B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5413": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5418A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5418B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5419A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5419B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5426A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5426B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5427": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5431": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5434A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5434B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5435B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5442A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5442B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5446A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5446B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5502": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_5603A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5603B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5603C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5603D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5603E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5605A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5605B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5608A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5608B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5612": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5613A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5613B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5616A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5616B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5617A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5617B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5622A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5622B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5623A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5623B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5626": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5627A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5627B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5632": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5634": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5635A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5635B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5641": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_5656A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5656B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5666": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5667A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5667B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5702A": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_5702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5902A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5902B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5903A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5903B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5906A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5906B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5907A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5907B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5912A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5912B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5913A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5913B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5916A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5916B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5917A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5917B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5922A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5922B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5923A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5923B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5926A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5926B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5927A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_5927B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6102A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6102B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6103A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6103B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6103C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6103D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6156A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6156B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6156C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6156D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6157A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6157B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6357A": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_6357B": {
+    "station": null,
+    "type": "BOUNDARY"
+  },
+  "E_T_6402A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6402B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6414A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6414B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6430A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6430B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6430C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6430D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6433C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6456A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6456B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6456C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6456D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6457": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6502A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6502B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6503A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6503B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6506A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6506B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6507A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6507B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6512A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6512B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6513A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6513B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6516A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6516B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6517A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6517B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6522A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6522B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6523A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6523B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6526A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6526B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6527A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6527B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703G": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6703H": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_6708": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6728A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6728B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6728C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6728D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6728E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6730A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6730B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6730C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6730D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6730E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6733A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6733B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6733C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6733D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6733E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6735": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6742": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6744": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6748": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6756G": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_6756H": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6757A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6757B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6803A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6803B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6806A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6806B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6813A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6813B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6816A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6816B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6823A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6823B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6826A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6826B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6833": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6836A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6836B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6841": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6844A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6844B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6845": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6851": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6854A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6854B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6855": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6861": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6864A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6864B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6865A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6865B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6872A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6872B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6874": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6875A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6875B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_6880": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7001": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7004A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7004B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7005A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7005B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7011": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7014A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7014B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7015": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7021": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7024A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7024B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7025A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7025B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7032A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7032B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7033A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7033B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7036": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7038": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7041A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7041B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7044": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7045A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7045B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7048": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7056A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7056B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7102A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7102B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7103A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7103B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7106A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7106B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7107A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7107B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7112A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7112B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7113A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7113B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7116A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7116B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7117A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7117B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7122A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7122B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7123A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7123B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7126A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7126B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7127A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7127B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7132A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7132B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7133A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7133B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7136A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7136B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7137A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7137B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7302A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7302B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7303A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7303B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7303C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7303D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7356A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7356B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7356C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7356D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7357A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7357B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7402A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7402B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7405A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7405B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7405C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7405D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7405E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7408": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7409": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7414A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7414B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7414C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7415A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7415B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7415C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7418": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419C": {
+    "station": "경주",
+    "type": "INTERSTATION"
+  },
+  "E_T_7419D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7419G": {
+    "station": "경주",
+    "type": "PLATFORM"
+  },
+  "E_T_7423A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7423B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7423C": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_7424A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7424B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7424C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7426A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7426B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7426C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7428A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7428B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7428C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7430A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7430B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7430C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7430D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7433C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7433D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7435A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7435B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7435C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7437F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7439A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7439B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7439C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7440A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7440B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7440C": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_7443A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7443B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7443C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7443D": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_7444A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7444B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7444C": {
+    "station": "경주",
+    "type": "INTERSTATION"
+  },
+  "E_T_7444D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7444E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7444F": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7444G": {
+    "station": "경주",
+    "type": "PLATFORM"
+  },
+  "E_T_7451A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7451B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7452A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7452B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7452C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7452D": {
+    "station": null,
+    "type": "PLATFORM"
+  },
+  "E_T_7454": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7456A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7456B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7456C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7456D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7502A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7502B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7503A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7503B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7506A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7506B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7507A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7507B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7512A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7512B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7513A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7513B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7516A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7516B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7517A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7517B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7522A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7522B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7523A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7523B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7526A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7526B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7527A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7527B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7602A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7602B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7702": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7801A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7801B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7806A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7806B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7811A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7811B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7814A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7814B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7817A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7817B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7822A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7822B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7827": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7832A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7832B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7832C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7833A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7833B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7835A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7835B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7838A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7838B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7842A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7842B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7843": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7845": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7852A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7852B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7853": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7858A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_7858B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8001A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8001B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8006A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8006B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8007A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8007B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8014A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8014B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8015A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8015B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8018A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8018B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8023A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8023B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8026A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8026B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8403A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8403B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8403C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8406A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8406B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8409A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8409B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8414A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8414B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8414C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8417A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8417B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8422A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8422B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8425A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8425B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8425C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8425D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8425E": {
+    "station": "울산",
+    "type": "PLATFORM"
+  },
+  "E_T_8426": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8428A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8428B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8430A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8430B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8430C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8430D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8433A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8433B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8433C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8435": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446C": {
+    "station": "울산",
+    "type": "INTERSTATION"
+  },
+  "E_T_8446D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446E": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446F": {
+    "station": "울산",
+    "type": "PLATFORM"
+  },
+  "E_T_8446G": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446H": {
+    "station": "울산",
+    "type": "PLATFORM"
+  },
+  "E_T_8446J": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446K": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8446L": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8449A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8449B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8452A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8452B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8452C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8453A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8453B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8453C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8456A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8456B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8603": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8606A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8606B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8607": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8611": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8615": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8618A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8618B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8621": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8626A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8626B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8803": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8805A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8805B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8812A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8812B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8813A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8813B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8818": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8821A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8821B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8824": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8828A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8828B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8831A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8831B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8831C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8834": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8838A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8838B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8841A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8841B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8844": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8848": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8851A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8851B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8854": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8857A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8857B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8862A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8862B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8866": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8867A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_8867B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9203A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9203B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9206A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9206B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9211A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9211B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9256A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9256B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9256C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9256D": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9257A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9257B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9604A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9604B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9607A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9607B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9612A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9612B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9612C": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9614": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9615A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9615B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9618": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9624": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9625": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9632A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9632B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9633": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9636": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9637A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9637B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9642": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9643A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9643B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9646": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9647A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9647B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9652": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9655": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9658": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9661": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9664": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9665": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9668": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9671": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9674": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9675A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9675B": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9678": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9702A": {
+    "station": null,
+    "type": "INTERSTATION"
+  },
+  "E_T_9702B": {
+    "station": null,
+    "type": "INTERSTATION"
+  }
+}

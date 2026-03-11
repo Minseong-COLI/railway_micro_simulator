@@ -1,0 +1,5541 @@
+[
+  {
+    "route_id": "RT0001",
+    "entry_lncr": "011621_TK_100T",
+    "exit_lncr": "011621_TK_B05T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_B05T"
+    ]
+  },
+  {
+    "route_id": "RT0002",
+    "entry_lncr": "011621_TK_100T",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_D5T",
+      "011621_TK_18T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0003",
+    "entry_lncr": "011621_TK_10AT",
+    "exit_lncr": "011621_TK_10BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_10BT"
+    ]
+  },
+  {
+    "route_id": "RT0004",
+    "entry_lncr": "011621_TK_10AT",
+    "exit_lncr": "011621_TK_ET",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_ET"
+    ]
+  },
+  {
+    "route_id": "RT0005",
+    "entry_lncr": "011621_TK_10AT",
+    "exit_lncr": "011621_TK_10BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_10BT"
+    ]
+  },
+  {
+    "route_id": "RT0006",
+    "entry_lncr": "011621_TK_10AT",
+    "exit_lncr": "011621_TK_16T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_12AT",
+      "011621_TK_12BT",
+      "011621_TK_13T",
+      "011621_TK_14BT",
+      "011621_TK_16T"
+    ]
+  },
+  {
+    "route_id": "RT0007",
+    "entry_lncr": "011621_TK_10BT",
+    "exit_lncr": "011621_TK_10AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_10AT"
+    ]
+  },
+  {
+    "route_id": "RT0008",
+    "entry_lncr": "011621_TK_10BT",
+    "exit_lncr": "011621_TK_FT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_FT"
+    ]
+  },
+  {
+    "route_id": "RT0009",
+    "entry_lncr": "011621_TK_12BT",
+    "exit_lncr": "011621_TK_10AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_12AT",
+      "011621_TK_10AT"
+    ]
+  },
+  {
+    "route_id": "RT0010",
+    "entry_lncr": "011621_TK_12BT",
+    "exit_lncr": "011621_TK_DT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_DT"
+    ]
+  },
+  {
+    "route_id": "RT0011",
+    "entry_lncr": "011621_TK_14AT",
+    "exit_lncr": "011621_TK_16T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_14BT",
+      "011621_TK_16T"
+    ]
+  },
+  {
+    "route_id": "RT0012",
+    "entry_lncr": "011621_TK_14AT",
+    "exit_lncr": "011621_TK_15T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_15T"
+    ]
+  },
+  {
+    "route_id": "RT0013",
+    "entry_lncr": "011621_TK_14BT",
+    "exit_lncr": "011621_TK_12BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_13T",
+      "011621_TK_12BT"
+    ]
+  },
+  {
+    "route_id": "RT0014",
+    "entry_lncr": "011621_TK_14BT",
+    "exit_lncr": "011580_TK_B2194T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_14AT",
+      "011621_TK_1BRT",
+      "011621_TK_B2200T",
+      "011621_TK_B2198T",
+      "011621_TK_B2196T",
+      "011580_TK_B2194T"
+    ]
+  },
+  {
+    "route_id": "RT0015",
+    "entry_lncr": "011621_TK_15T",
+    "exit_lncr": "030057_TK_DN5T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_23BT",
+      "011621_TK_D2T",
+      "011621_TK_4BRT",
+      "011621_TK_84AT",
+      "011621_TK_DN3BT",
+      "030057_TK_DN5T"
+    ]
+  },
+  {
+    "route_id": "RT0016",
+    "entry_lncr": "011621_TK_15T",
+    "exit_lncr": "011621_TK_84BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D3T",
+      "011621_TK_B13AT",
+      "011621_TK_84BT"
+    ]
+  },
+  {
+    "route_id": "RT0017",
+    "entry_lncr": "011621_TK_16T",
+    "exit_lncr": "011621_TK_18T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_18T"
+    ]
+  },
+  {
+    "route_id": "RT0018",
+    "entry_lncr": "011621_TK_16T",
+    "exit_lncr": "011621_TK_B13BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D4T",
+      "011621_TK_B13BT"
+    ]
+  },
+  {
+    "route_id": "RT0019",
+    "entry_lncr": "011621_TK_18T",
+    "exit_lncr": "011621_TK_20T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_20T"
+    ]
+  },
+  {
+    "route_id": "RT0020",
+    "entry_lncr": "011621_TK_18T",
+    "exit_lncr": "011621_TK_85BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D5T",
+      "011621_TK_100T",
+      "011621_TK_97T",
+      "011621_TK_96T",
+      "011621_TK_92T",
+      "011621_TK_85BT"
+    ]
+  },
+  {
+    "route_id": "RT0021",
+    "entry_lncr": "011621_TK_20T",
+    "exit_lncr": "011621_TK_85BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D6T",
+      "011621_TK_B05T",
+      "011621_TK_100T",
+      "011621_TK_97T",
+      "011621_TK_96T",
+      "011621_TK_92T",
+      "011621_TK_85BT"
+    ]
+  },
+  {
+    "route_id": "RT0022",
+    "entry_lncr": "011621_TK_20T",
+    "exit_lncr": "011621_TK_85BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D7T",
+      "011621_TK_B05T",
+      "011621_TK_100T",
+      "011621_TK_97T",
+      "011621_TK_96T",
+      "011621_TK_92T",
+      "011621_TK_85BT"
+    ]
+  },
+  {
+    "route_id": "RT0023",
+    "entry_lncr": "011621_TK_20T",
+    "exit_lncr": "011621_TK_85BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D8T",
+      "011621_TK_97T",
+      "011621_TK_96T",
+      "011621_TK_92T",
+      "011621_TK_85BT"
+    ]
+  },
+  {
+    "route_id": "RT0024",
+    "entry_lncr": "011621_TK_23AT",
+    "exit_lncr": "011621_TK_TC2907",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_TC2907"
+    ]
+  },
+  {
+    "route_id": "RT0025",
+    "entry_lncr": "011621_TK_23AT",
+    "exit_lncr": "E_T_2803B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2863B",
+      "E_T_2863A",
+      "E_T_2861",
+      "E_T_2859",
+      "E_T_2857",
+      "E_T_2813B",
+      "E_T_2813A",
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0026",
+    "entry_lncr": "011621_TK_23AT",
+    "exit_lncr": "030057_TK_DN5T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_23BT",
+      "011621_TK_D2T",
+      "011621_TK_4BRT",
+      "011621_TK_84AT",
+      "011621_TK_DN3BT",
+      "030057_TK_DN5T"
+    ]
+  },
+  {
+    "route_id": "RT0027",
+    "entry_lncr": "011621_TK_23AT",
+    "exit_lncr": "011668_TK_N23AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_D1T",
+      "011621_TK_4ART",
+      "011621_TK_D1T1",
+      "011668_TK_TC2909T",
+      "011668_TK_TC2911T",
+      "011668_TK_TC2913T",
+      "011668_TK_TC2915T",
+      "011668_TK_XT",
+      "011668_TK_N23AT"
+    ]
+  },
+  {
+    "route_id": "RT0028",
+    "entry_lncr": "011621_TK_23BT",
+    "exit_lncr": "011580_TK_B2194T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_15T",
+      "011621_TK_14AT",
+      "011621_TK_1BRT",
+      "011621_TK_B2200T",
+      "011621_TK_B2198T",
+      "011621_TK_B2196T",
+      "011580_TK_B2194T"
+    ]
+  },
+  {
+    "route_id": "RT0029",
+    "entry_lncr": "011621_TK_23BT",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0030",
+    "entry_lncr": "011621_TK_26AT",
+    "exit_lncr": "011621_TK_26BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_26BT"
+    ]
+  },
+  {
+    "route_id": "RT0031",
+    "entry_lncr": "011621_TK_26AT",
+    "exit_lncr": "011621_TK_31T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_27BT",
+      "011621_TK_31T"
+    ]
+  },
+  {
+    "route_id": "RT0032",
+    "entry_lncr": "011621_TK_26BT",
+    "exit_lncr": "011621_TK_LT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_26AT",
+      "011621_TK_LT"
+    ]
+  },
+  {
+    "route_id": "RT0033",
+    "entry_lncr": "011621_TK_26BT",
+    "exit_lncr": "011621_TK_29T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_29T"
+    ]
+  },
+  {
+    "route_id": "RT0034",
+    "entry_lncr": "011621_TK_27AT",
+    "exit_lncr": "011621_TK_31T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_27BT",
+      "011621_TK_31T"
+    ]
+  },
+  {
+    "route_id": "RT0035",
+    "entry_lncr": "011621_TK_27AT",
+    "exit_lncr": "011621_TK_30T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_30T"
+    ]
+  },
+  {
+    "route_id": "RT0036",
+    "entry_lncr": "011621_TK_27BT",
+    "exit_lncr": "011621_TK_LT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_26AT",
+      "011621_TK_LT"
+    ]
+  },
+  {
+    "route_id": "RT0037",
+    "entry_lncr": "011621_TK_27BT",
+    "exit_lncr": "011580_TK_B2185T2",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_27AT",
+      "011621_TK_B2187T",
+      "011580_TK_B2185T2"
+    ]
+  },
+  {
+    "route_id": "RT0038",
+    "entry_lncr": "011621_TK_29T",
+    "exit_lncr": "011621_TK_JT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_JT"
+    ]
+  },
+  {
+    "route_id": "RT0039",
+    "entry_lncr": "011621_TK_29T",
+    "exit_lncr": "011621_TK_KT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_KT"
+    ]
+  },
+  {
+    "route_id": "RT0040",
+    "entry_lncr": "011621_TK_30T",
+    "exit_lncr": "011621_TK_33AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_33AT"
+    ]
+  },
+  {
+    "route_id": "RT0041",
+    "entry_lncr": "011621_TK_30T",
+    "exit_lncr": "011621_TK_60BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_U4T",
+      "011621_TK_68T",
+      "011621_TK_66T",
+      "011621_TK_60BT"
+    ]
+  },
+  {
+    "route_id": "RT0042",
+    "entry_lncr": "011621_TK_31T",
+    "exit_lncr": "011621_TK_32T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_32T"
+    ]
+  },
+  {
+    "route_id": "RT0043",
+    "entry_lncr": "011621_TK_31T",
+    "exit_lncr": "011621_TK_60BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_U5T",
+      "011621_TK_70T",
+      "011621_TK_68T",
+      "011621_TK_66T",
+      "011621_TK_60BT"
+    ]
+  },
+  {
+    "route_id": "RT0044",
+    "entry_lncr": "011621_TK_32T",
+    "exit_lncr": "011621_TK_60BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_39BT",
+      "011621_TK_U7T",
+      "011621_TK_72BT",
+      "011621_TK_72AT",
+      "011621_TK_70T",
+      "011621_TK_68T",
+      "011621_TK_66T",
+      "011621_TK_60BT"
+    ]
+  },
+  {
+    "route_id": "RT0045",
+    "entry_lncr": "011621_TK_32T",
+    "exit_lncr": "011621_TK_60BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_U6T",
+      "011621_TK_72AT",
+      "011621_TK_70T",
+      "011621_TK_68T",
+      "011621_TK_66T",
+      "011621_TK_60BT"
+    ]
+  },
+  {
+    "route_id": "RT0046",
+    "entry_lncr": "011621_TK_33AT",
+    "exit_lncr": "030057_TK_CT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_33BT",
+      "011621_TK_34BT",
+      "011621_TK_U2T",
+      "011621_TK_60AT",
+      "011621_TK_UP1T",
+      "011621_TK_UP2T",
+      "011621_TK_UP3T",
+      "011621_TK_UP4T",
+      "011621_TK_UP5T",
+      "030057_TK_CT"
+    ]
+  },
+  {
+    "route_id": "RT0047",
+    "entry_lncr": "011621_TK_33AT",
+    "exit_lncr": "011621_TK_60BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_U3T",
+      "011621_TK_66T",
+      "011621_TK_60BT"
+    ]
+  },
+  {
+    "route_id": "RT0048",
+    "entry_lncr": "011621_TK_34AT",
+    "exit_lncr": "030057_TK_CT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_34BT",
+      "011621_TK_U2T",
+      "011621_TK_60AT",
+      "011621_TK_UP1T",
+      "011621_TK_UP2T",
+      "011621_TK_UP3T",
+      "011621_TK_UP4T",
+      "011621_TK_UP5T",
+      "030057_TK_CT"
+    ]
+  },
+  {
+    "route_id": "RT0049",
+    "entry_lncr": "011621_TK_34AT",
+    "exit_lncr": "011668_TK_N24AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_U1T",
+      "011621_TK_TC2910",
+      "011621_TK_TC2912",
+      "011621_TK_TC2914",
+      "011621_TK_TC2916",
+      "011621_TK_TC2918",
+      "011668_TK_AT",
+      "011668_TK_N21BT",
+      "011668_TK_N24AT"
+    ]
+  },
+  {
+    "route_id": "RT0050",
+    "entry_lncr": "011621_TK_34BT",
+    "exit_lncr": "011580_TK_B2185T2",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_33BT",
+      "011621_TK_33AT",
+      "011621_TK_30T",
+      "011621_TK_27AT",
+      "011621_TK_B2187T",
+      "011580_TK_B2185T2"
+    ]
+  },
+  {
+    "route_id": "RT0051",
+    "entry_lncr": "011621_TK_34BT",
+    "exit_lncr": "E_T_2856B",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_34AT",
+      "011621_TK_TC2908",
+      "011621_TK_TC2906",
+      "011621_TK_TC2904",
+      "E_T_2902",
+      "E_T_2864",
+      "E_T_2862",
+      "E_T_2860A",
+      "E_T_2860B",
+      "E_T_2856A",
+      "E_T_2856B"
+    ]
+  },
+  {
+    "route_id": "RT0052",
+    "entry_lncr": "011621_TK_53T",
+    "exit_lncr": "011621_TK_55T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_55T"
+    ]
+  },
+  {
+    "route_id": "RT0053",
+    "entry_lncr": "011621_TK_53T",
+    "exit_lncr": "011621_TK_66T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_60BT1",
+      "011621_TK_60BT",
+      "011621_TK_66T"
+    ]
+  },
+  {
+    "route_id": "RT0054",
+    "entry_lncr": "011621_TK_54T",
+    "exit_lncr": "011621_TK_57BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_57BT"
+    ]
+  },
+  {
+    "route_id": "RT0055",
+    "entry_lncr": "011621_TK_54T",
+    "exit_lncr": "011621_TK_78T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_73BT",
+      "011621_TK_74BT",
+      "011621_TK_78T"
+    ]
+  },
+  {
+    "route_id": "RT0056",
+    "entry_lncr": "011621_TK_55T",
+    "exit_lncr": "011621_TK_56T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_56T"
+    ]
+  },
+  {
+    "route_id": "RT0057",
+    "entry_lncr": "011621_TK_55T",
+    "exit_lncr": "011621_TK_Z2T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_Z2T"
+    ]
+  },
+  {
+    "route_id": "RT0058",
+    "entry_lncr": "011621_TK_56T",
+    "exit_lncr": "011621_TK_57AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0059",
+    "entry_lncr": "011621_TK_56T",
+    "exit_lncr": "011621_TK_Z1T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_Z1T"
+    ]
+  },
+  {
+    "route_id": "RT0060",
+    "entry_lncr": "011621_TK_57AT",
+    "exit_lncr": "011621_TK_57BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_57BT"
+    ]
+  },
+  {
+    "route_id": "RT0061",
+    "entry_lncr": "011621_TK_57AT",
+    "exit_lncr": "011621_TK_59AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_59AT"
+    ]
+  },
+  {
+    "route_id": "RT0062",
+    "entry_lncr": "011621_TK_57AT",
+    "exit_lncr": "011668_TK_29AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_56T",
+      "011621_TK_55T",
+      "011621_TK_53T",
+      "011621_TK_53T1",
+      "011621_TK_2CRT",
+      "011621_TK_B2191T",
+      "011621_TK_B2193T",
+      "011621_TK_B2195T",
+      "011668_TK_CT",
+      "011668_TK_24BT",
+      "011668_TK_25BT",
+      "011668_TK_29AT"
+    ]
+  },
+  {
+    "route_id": "RT0063",
+    "entry_lncr": "011621_TK_57AT",
+    "exit_lncr": "011621_TK_57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_57BT"
+    ]
+  },
+  {
+    "route_id": "RT0064",
+    "entry_lncr": "011621_TK_57BT",
+    "exit_lncr": "011621_TK_57AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0065",
+    "entry_lncr": "011621_TK_57BT",
+    "exit_lncr": "011621_TK_74AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_74AT"
+    ]
+  },
+  {
+    "route_id": "RT0066",
+    "entry_lncr": "011621_TK_57BT",
+    "exit_lncr": "011621_TK_ZT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_54T",
+      "011621_TK_ZT"
+    ]
+  },
+  {
+    "route_id": "RT0067",
+    "entry_lncr": "011621_TK_57BT",
+    "exit_lncr": "011621_TK_57AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0068",
+    "entry_lncr": "011621_TK_59AT",
+    "exit_lncr": "011621_TK_013T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_59BT",
+      "011621_TK_88T",
+      "011621_TK_013T"
+    ]
+  },
+  {
+    "route_id": "RT0069",
+    "entry_lncr": "011621_TK_59AT",
+    "exit_lncr": "011621_TK_UT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_UT"
+    ]
+  },
+  {
+    "route_id": "RT0070",
+    "entry_lncr": "011621_TK_59BT",
+    "exit_lncr": "011621_TK_57AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_59AT",
+      "011621_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0071",
+    "entry_lncr": "011621_TK_59BT",
+    "exit_lncr": "011621_TK_57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_82T",
+      "011621_TK_76T",
+      "011621_TK_75T",
+      "011621_TK_74AT",
+      "011621_TK_57BT"
+    ]
+  },
+  {
+    "route_id": "RT0072",
+    "entry_lncr": "011621_TK_60AT",
+    "exit_lncr": "011621_TK_66T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_60BT",
+      "011621_TK_66T"
+    ]
+  },
+  {
+    "route_id": "RT0073",
+    "entry_lncr": "011621_TK_60AT",
+    "exit_lncr": "011621_TK_34BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_U2T",
+      "011621_TK_34BT"
+    ]
+  },
+  {
+    "route_id": "RT0074",
+    "entry_lncr": "011621_TK_60BT",
+    "exit_lncr": "030057_TK_CT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_60AT",
+      "011621_TK_UP1T",
+      "011621_TK_UP2T",
+      "011621_TK_UP3T",
+      "011621_TK_UP4T",
+      "011621_TK_UP5T",
+      "030057_TK_CT"
+    ]
+  },
+  {
+    "route_id": "RT0075",
+    "entry_lncr": "011621_TK_60BT",
+    "exit_lncr": "011668_TK_29AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_60BT1",
+      "011621_TK_53T",
+      "011621_TK_53T1",
+      "011621_TK_2CRT",
+      "011621_TK_B2191T",
+      "011621_TK_B2193T",
+      "011621_TK_B2195T",
+      "011668_TK_CT",
+      "011668_TK_24BT",
+      "011668_TK_25BT",
+      "011668_TK_29AT"
+    ]
+  },
+  {
+    "route_id": "RT0076",
+    "entry_lncr": "011621_TK_66T",
+    "exit_lncr": "011621_TK_68T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_68T"
+    ]
+  },
+  {
+    "route_id": "RT0077",
+    "entry_lncr": "011621_TK_66T",
+    "exit_lncr": "011580_TK_B2185T2",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_U3T",
+      "011621_TK_33AT",
+      "011621_TK_30T",
+      "011621_TK_27AT",
+      "011621_TK_B2187T",
+      "011580_TK_B2185T2"
+    ]
+  },
+  {
+    "route_id": "RT0078",
+    "entry_lncr": "011621_TK_68T",
+    "exit_lncr": "011621_TK_70T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_70T"
+    ]
+  },
+  {
+    "route_id": "RT0079",
+    "entry_lncr": "011621_TK_68T",
+    "exit_lncr": "011580_TK_B2185T2",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_U4T",
+      "011621_TK_30T",
+      "011621_TK_27AT",
+      "011621_TK_B2187T",
+      "011580_TK_B2185T2"
+    ]
+  },
+  {
+    "route_id": "RT0080",
+    "entry_lncr": "011621_TK_70T",
+    "exit_lncr": "011621_TK_72AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_72AT"
+    ]
+  },
+  {
+    "route_id": "RT0081",
+    "entry_lncr": "011621_TK_70T",
+    "exit_lncr": "011621_TK_LT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_U5T",
+      "011621_TK_31T",
+      "011621_TK_26AT",
+      "011621_TK_LT"
+    ]
+  },
+  {
+    "route_id": "RT0082",
+    "entry_lncr": "011621_TK_72AT",
+    "exit_lncr": "011621_TK_LT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_72BT",
+      "011621_TK_U7T",
+      "011621_TK_39BT",
+      "011621_TK_32T",
+      "011621_TK_31T",
+      "011621_TK_26AT",
+      "011621_TK_LT"
+    ]
+  },
+  {
+    "route_id": "RT0083",
+    "entry_lncr": "011621_TK_72AT",
+    "exit_lncr": "011621_TK_LT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_U6T",
+      "011621_TK_32T",
+      "011621_TK_31T",
+      "011621_TK_26AT",
+      "011621_TK_LT"
+    ]
+  },
+  {
+    "route_id": "RT0084",
+    "entry_lncr": "011621_TK_73AT",
+    "exit_lncr": "011621_TK_78T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_73BT",
+      "011621_TK_74BT",
+      "011621_TK_78T"
+    ]
+  },
+  {
+    "route_id": "RT0085",
+    "entry_lncr": "011621_TK_73AT",
+    "exit_lncr": "011621_TK_85AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_85AT"
+    ]
+  },
+  {
+    "route_id": "RT0086",
+    "entry_lncr": "011621_TK_73BT",
+    "exit_lncr": "011621_TK_ZT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_54T",
+      "011621_TK_ZT"
+    ]
+  },
+  {
+    "route_id": "RT0087",
+    "entry_lncr": "011621_TK_73BT",
+    "exit_lncr": "011668_TK_22AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_73AT",
+      "011621_TK_BT",
+      "011668_TK_B2204T",
+      "011668_TK_B2206T",
+      "011668_TK_B2208T",
+      "011668_TK_B2210T",
+      "011668_TK_X1T",
+      "011668_TK_22AT"
+    ]
+  },
+  {
+    "route_id": "RT0088",
+    "entry_lncr": "011621_TK_74AT",
+    "exit_lncr": "011621_TK_78T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_74BT",
+      "011621_TK_78T"
+    ]
+  },
+  {
+    "route_id": "RT0089",
+    "entry_lncr": "011621_TK_74AT",
+    "exit_lncr": "011621_TK_75T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_75T"
+    ]
+  },
+  {
+    "route_id": "RT0090",
+    "entry_lncr": "011621_TK_74BT",
+    "exit_lncr": "011621_TK_73BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_73BT"
+    ]
+  },
+  {
+    "route_id": "RT0091",
+    "entry_lncr": "011621_TK_74BT",
+    "exit_lncr": "011621_TK_57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_74AT",
+      "011621_TK_57BT"
+    ]
+  },
+  {
+    "route_id": "RT0092",
+    "entry_lncr": "011621_TK_75T",
+    "exit_lncr": "011621_TK_76T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_76T"
+    ]
+  },
+  {
+    "route_id": "RT0093",
+    "entry_lncr": "011621_TK_75T",
+    "exit_lncr": "011621_TK_77T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_77T"
+    ]
+  },
+  {
+    "route_id": "RT0094",
+    "entry_lncr": "011621_TK_76T",
+    "exit_lncr": "011621_TK_80T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_80T"
+    ]
+  },
+  {
+    "route_id": "RT0095",
+    "entry_lncr": "011621_TK_76T",
+    "exit_lncr": "011621_TK_013T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_82T",
+      "011621_TK_59BT",
+      "011621_TK_88T",
+      "011621_TK_013T"
+    ]
+  },
+  {
+    "route_id": "RT0096",
+    "entry_lncr": "011621_TK_77T",
+    "exit_lncr": "011621_TK_010T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_010T"
+    ]
+  },
+  {
+    "route_id": "RT0097",
+    "entry_lncr": "011621_TK_77T",
+    "exit_lncr": "011621_TK_79T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_79T"
+    ]
+  },
+  {
+    "route_id": "RT0098",
+    "entry_lncr": "011621_TK_78T",
+    "exit_lncr": "011621_TK_81T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_81T"
+    ]
+  },
+  {
+    "route_id": "RT0099",
+    "entry_lncr": "011621_TK_78T",
+    "exit_lncr": "011621_TK_07T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_83T",
+      "011621_TK_07T"
+    ]
+  },
+  {
+    "route_id": "RT0100",
+    "entry_lncr": "011621_TK_79T",
+    "exit_lncr": "011621_TK_08T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_08T"
+    ]
+  },
+  {
+    "route_id": "RT0101",
+    "entry_lncr": "011621_TK_79T",
+    "exit_lncr": "011621_TK_09T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_09T"
+    ]
+  },
+  {
+    "route_id": "RT0102",
+    "entry_lncr": "011621_TK_80T",
+    "exit_lncr": "011621_TK_011T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_011T"
+    ]
+  },
+  {
+    "route_id": "RT0103",
+    "entry_lncr": "011621_TK_80T",
+    "exit_lncr": "011621_TK_012T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_012T"
+    ]
+  },
+  {
+    "route_id": "RT0104",
+    "entry_lncr": "011621_TK_81T",
+    "exit_lncr": "011621_TK_92T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_86T",
+      "011621_TK_85BT",
+      "011621_TK_92T"
+    ]
+  },
+  {
+    "route_id": "RT0105",
+    "entry_lncr": "011621_TK_81T",
+    "exit_lncr": "011621_TK_89T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_89T"
+    ]
+  },
+  {
+    "route_id": "RT0106",
+    "entry_lncr": "011621_TK_84AT",
+    "exit_lncr": "011621_TK_23BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_4BRT",
+      "011621_TK_D2T",
+      "011621_TK_23BT"
+    ]
+  },
+  {
+    "route_id": "RT0107",
+    "entry_lncr": "011621_TK_84AT",
+    "exit_lncr": "011621_TK_B13AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_84BT",
+      "011621_TK_B13AT"
+    ]
+  },
+  {
+    "route_id": "RT0108",
+    "entry_lncr": "011621_TK_84BT",
+    "exit_lncr": "030057_TK_DN5T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_84AT",
+      "011621_TK_DN3BT",
+      "030057_TK_DN5T"
+    ]
+  },
+  {
+    "route_id": "RT0109",
+    "entry_lncr": "011621_TK_84BT",
+    "exit_lncr": "011668_TK_22AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_85AT",
+      "011621_TK_73AT",
+      "011621_TK_BT",
+      "011668_TK_B2204T",
+      "011668_TK_B2206T",
+      "011668_TK_B2208T",
+      "011668_TK_B2210T",
+      "011668_TK_X1T",
+      "011668_TK_22AT"
+    ]
+  },
+  {
+    "route_id": "RT0110",
+    "entry_lncr": "011621_TK_85AT",
+    "exit_lncr": "011621_TK_B13AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_84BT",
+      "011621_TK_B13AT"
+    ]
+  },
+  {
+    "route_id": "RT0111",
+    "entry_lncr": "011621_TK_85AT",
+    "exit_lncr": "011621_TK_92T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_85BT",
+      "011621_TK_92T"
+    ]
+  },
+  {
+    "route_id": "RT0112",
+    "entry_lncr": "011621_TK_85BT",
+    "exit_lncr": "011668_TK_22AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_85AT",
+      "011621_TK_73AT",
+      "011621_TK_BT",
+      "011668_TK_B2204T",
+      "011668_TK_B2206T",
+      "011668_TK_B2208T",
+      "011668_TK_B2210T",
+      "011668_TK_X1T",
+      "011668_TK_22AT"
+    ]
+  },
+  {
+    "route_id": "RT0113",
+    "entry_lncr": "011621_TK_85BT",
+    "exit_lncr": "011621_TK_74BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_86T",
+      "011621_TK_81T",
+      "011621_TK_78T",
+      "011621_TK_74BT"
+    ]
+  },
+  {
+    "route_id": "RT0114",
+    "entry_lncr": "011621_TK_89T",
+    "exit_lncr": "011621_TK_90T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_90T"
+    ]
+  },
+  {
+    "route_id": "RT0115",
+    "entry_lncr": "011621_TK_89T",
+    "exit_lncr": "011621_TK_93T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_91T",
+      "011621_TK_93T"
+    ]
+  },
+  {
+    "route_id": "RT0116",
+    "entry_lncr": "011621_TK_90T",
+    "exit_lncr": "011621_TK_03T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_03T"
+    ]
+  },
+  {
+    "route_id": "RT0117",
+    "entry_lncr": "011621_TK_90T",
+    "exit_lncr": "011621_TK_04T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_04T"
+    ]
+  },
+  {
+    "route_id": "RT0118",
+    "entry_lncr": "011621_TK_92T",
+    "exit_lncr": "011621_TK_97T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_96T",
+      "011621_TK_97T"
+    ]
+  },
+  {
+    "route_id": "RT0119",
+    "entry_lncr": "011621_TK_92T",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_B13BT",
+      "011621_TK_D4T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0120",
+    "entry_lncr": "011621_TK_93T",
+    "exit_lncr": "011621_TK_01T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_01T"
+    ]
+  },
+  {
+    "route_id": "RT0121",
+    "entry_lncr": "011621_TK_93T",
+    "exit_lncr": "011621_TK_02T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_02T"
+    ]
+  },
+  {
+    "route_id": "RT0122",
+    "entry_lncr": "011621_TK_97T",
+    "exit_lncr": "011621_TK_100T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_100T"
+    ]
+  },
+  {
+    "route_id": "RT0123",
+    "entry_lncr": "011621_TK_97T",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_D8T",
+      "011621_TK_20T",
+      "011621_TK_18T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0124",
+    "entry_lncr": "011621_TK_B05T",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_D6T",
+      "011621_TK_20T",
+      "011621_TK_18T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0125",
+    "entry_lncr": "011621_TK_B05T",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_D7T",
+      "011621_TK_20T",
+      "011621_TK_18T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0126",
+    "entry_lncr": "011621_TK_B13AT",
+    "exit_lncr": "011621_TK_14BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_B13BT",
+      "011621_TK_D4T",
+      "011621_TK_16T",
+      "011621_TK_14BT"
+    ]
+  },
+  {
+    "route_id": "RT0127",
+    "entry_lncr": "011621_TK_B13AT",
+    "exit_lncr": "011580_TK_B2194T",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_D3T",
+      "011621_TK_15T",
+      "011621_TK_14AT",
+      "011621_TK_1BRT",
+      "011621_TK_B2200T",
+      "011621_TK_B2198T",
+      "011621_TK_B2196T",
+      "011580_TK_B2194T"
+    ]
+  },
+  {
+    "route_id": "RT0128",
+    "entry_lncr": "011621_TK_B13BT",
+    "exit_lncr": "011621_TK_85BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_92T",
+      "011621_TK_85BT"
+    ]
+  },
+  {
+    "route_id": "RT0129",
+    "entry_lncr": "011621_TK_B13BT",
+    "exit_lncr": "011621_TK_84BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_B13AT",
+      "011621_TK_84BT"
+    ]
+  },
+  {
+    "route_id": "RT0130",
+    "entry_lncr": "011621_TK_TC2905",
+    "exit_lncr": "011621_TK_TC2903",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_TC2903"
+    ]
+  },
+  {
+    "route_id": "RT0131",
+    "entry_lncr": "011621_TK_TC2905",
+    "exit_lncr": "E_T_2803B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2863A",
+      "E_T_2861",
+      "E_T_2859",
+      "E_T_2857",
+      "E_T_2813B",
+      "E_T_2813A",
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0132",
+    "entry_lncr": "011621_TK_TC2905",
+    "exit_lncr": "E_T_2803B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2863B",
+      "E_T_2863A",
+      "E_T_2861",
+      "E_T_2859",
+      "E_T_2857",
+      "E_T_2813B",
+      "E_T_2813A",
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0133",
+    "entry_lncr": "011621_TK_TC2907",
+    "exit_lncr": "011621_TK_TC2905",
+    "direction": "UP",
+    "track_circuits": [
+      "011621_TK_TC2905"
+    ]
+  },
+  {
+    "route_id": "RT0134",
+    "entry_lncr": "011621_TK_TC2907",
+    "exit_lncr": "E_T_2803B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2863B",
+      "E_T_2863A",
+      "E_T_2861",
+      "E_T_2859",
+      "E_T_2857",
+      "E_T_2813B",
+      "E_T_2813A",
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0135",
+    "entry_lncr": "011668_TK_21AT",
+    "exit_lncr": "011668_TK_30AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_30AT"
+    ]
+  },
+  {
+    "route_id": "RT0136",
+    "entry_lncr": "011668_TK_21AT",
+    "exit_lncr": "011668_TK_N24AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N21BT",
+      "011668_TK_N24AT"
+    ]
+  },
+  {
+    "route_id": "RT0137",
+    "entry_lncr": "011668_TK_22AT",
+    "exit_lncr": "011668_TK_25AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_22BT",
+      "011668_TK_25AT"
+    ]
+  },
+  {
+    "route_id": "RT0138",
+    "entry_lncr": "011668_TK_22AT",
+    "exit_lncr": "011668_TK_26AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_23BT",
+      "011668_TK_26AT"
+    ]
+  },
+  {
+    "route_id": "RT0139",
+    "entry_lncr": "011668_TK_22BT",
+    "exit_lncr": "011621_TK_73AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_22AT",
+      "011668_TK_X1T",
+      "011668_TK_B2210T",
+      "011668_TK_B2208T",
+      "011668_TK_B2206T",
+      "011668_TK_B2204T",
+      "011621_TK_BT",
+      "011621_TK_73AT"
+    ]
+  },
+  {
+    "route_id": "RT0140",
+    "entry_lncr": "011668_TK_22BT",
+    "exit_lncr": "011668_TK_GT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_GT"
+    ]
+  },
+  {
+    "route_id": "RT0141",
+    "entry_lncr": "011668_TK_23BT",
+    "exit_lncr": "011621_TK_73AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_22AT",
+      "011668_TK_X1T",
+      "011668_TK_B2210T",
+      "011668_TK_B2208T",
+      "011668_TK_B2206T",
+      "011668_TK_B2204T",
+      "011621_TK_BT",
+      "011621_TK_73AT"
+    ]
+  },
+  {
+    "route_id": "RT0142",
+    "entry_lncr": "011668_TK_23BT",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N23AT",
+      "011668_TK_XT",
+      "011668_TK_TC2915T",
+      "011668_TK_TC2913T",
+      "011668_TK_TC2911T",
+      "011668_TK_TC2909T",
+      "011621_TK_D1T1",
+      "011621_TK_4ART",
+      "011621_TK_D1T",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0143",
+    "entry_lncr": "011668_TK_24BT",
+    "exit_lncr": "011621_TK_53T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_CT",
+      "011621_TK_B2195T",
+      "011621_TK_B2193T",
+      "011621_TK_B2191T",
+      "011621_TK_2CRT",
+      "011621_TK_53T1",
+      "011621_TK_53T"
+    ]
+  },
+  {
+    "route_id": "RT0144",
+    "entry_lncr": "011668_TK_24BT",
+    "exit_lncr": "011668_TK_N21BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N24AT",
+      "011668_TK_N21BT"
+    ]
+  },
+  {
+    "route_id": "RT0145",
+    "entry_lncr": "011668_TK_25AT",
+    "exit_lncr": "011668_TK_29AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_25BT",
+      "011668_TK_29AT"
+    ]
+  },
+  {
+    "route_id": "RT0146",
+    "entry_lncr": "011668_TK_25AT",
+    "exit_lncr": "011668_TK_36T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_26BT",
+      "011668_TK_31BT",
+      "011668_TK_36T"
+    ]
+  },
+  {
+    "route_id": "RT0147",
+    "entry_lncr": "011668_TK_25BT",
+    "exit_lncr": "011668_TK_24BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_24BT"
+    ]
+  },
+  {
+    "route_id": "RT0148",
+    "entry_lncr": "011668_TK_25BT",
+    "exit_lncr": "011668_TK_22BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_25AT",
+      "011668_TK_22BT"
+    ]
+  },
+  {
+    "route_id": "RT0149",
+    "entry_lncr": "011668_TK_26AT",
+    "exit_lncr": "011668_TK_36T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_26BT",
+      "011668_TK_31BT",
+      "011668_TK_36T"
+    ]
+  },
+  {
+    "route_id": "RT0150",
+    "entry_lncr": "011668_TK_26AT",
+    "exit_lncr": "011668_TK_N37T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N37T"
+    ]
+  },
+  {
+    "route_id": "RT0151",
+    "entry_lncr": "011668_TK_26BT",
+    "exit_lncr": "011668_TK_22BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_25AT",
+      "011668_TK_22BT"
+    ]
+  },
+  {
+    "route_id": "RT0152",
+    "entry_lncr": "011668_TK_26BT",
+    "exit_lncr": "011668_TK_23BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_26AT",
+      "011668_TK_23BT"
+    ]
+  },
+  {
+    "route_id": "RT0153",
+    "entry_lncr": "011668_TK_27T",
+    "exit_lncr": "011668_TK_28T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_28T"
+    ]
+  },
+  {
+    "route_id": "RT0154",
+    "entry_lncr": "011668_TK_27T",
+    "exit_lncr": "011668_TK_34AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_30BT",
+      "011668_TK_34AT"
+    ]
+  },
+  {
+    "route_id": "RT0155",
+    "entry_lncr": "011668_TK_28T",
+    "exit_lncr": "011668_TK_ST",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_ST"
+    ]
+  },
+  {
+    "route_id": "RT0156",
+    "entry_lncr": "011668_TK_28T",
+    "exit_lncr": "011668_TK_ZT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_ZT"
+    ]
+  },
+  {
+    "route_id": "RT0157",
+    "entry_lncr": "011668_TK_29AT",
+    "exit_lncr": "011668_TK_31AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_31AT"
+    ]
+  },
+  {
+    "route_id": "RT0158",
+    "entry_lncr": "011668_TK_29AT",
+    "exit_lncr": "011668_TK_N35T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N29BT",
+      "011668_TK_N35T"
+    ]
+  },
+  {
+    "route_id": "RT0159",
+    "entry_lncr": "011668_TK_30AT",
+    "exit_lncr": "011668_TK_34AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_30BT",
+      "011668_TK_34AT"
+    ]
+  },
+  {
+    "route_id": "RT0160",
+    "entry_lncr": "011668_TK_30AT",
+    "exit_lncr": "011668_TK_41T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_34BT",
+      "011668_TK_38BT",
+      "011668_TK_41T"
+    ]
+  },
+  {
+    "route_id": "RT0161",
+    "entry_lncr": "011668_TK_30BT",
+    "exit_lncr": "011668_TK_QT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_27T",
+      "011668_TK_QT"
+    ]
+  },
+  {
+    "route_id": "RT0162",
+    "entry_lncr": "011668_TK_30BT",
+    "exit_lncr": "030057_TK_B3001T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_30AT",
+      "011668_TK_21AT",
+      "011668_TK_X2T",
+      "011668_TK_1CRT",
+      "030057_TK_B3001T"
+    ]
+  },
+  {
+    "route_id": "RT0163",
+    "entry_lncr": "011668_TK_31AT",
+    "exit_lncr": "011668_TK_36T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_31BT",
+      "011668_TK_36T"
+    ]
+  },
+  {
+    "route_id": "RT0164",
+    "entry_lncr": "011668_TK_31AT",
+    "exit_lncr": "011668_TK_33T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_33T"
+    ]
+  },
+  {
+    "route_id": "RT0165",
+    "entry_lncr": "011668_TK_31BT",
+    "exit_lncr": "011668_TK_26BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_26BT"
+    ]
+  },
+  {
+    "route_id": "RT0166",
+    "entry_lncr": "011668_TK_31BT",
+    "exit_lncr": "011668_TK_25BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_31AT",
+      "011668_TK_29AT",
+      "011668_TK_25BT"
+    ]
+  },
+  {
+    "route_id": "RT0167",
+    "entry_lncr": "011668_TK_33T",
+    "exit_lncr": "011668_TK_55BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_6T",
+      "011668_TK_63T",
+      "011668_TK_58AT",
+      "011668_TK_57AT",
+      "011668_TK_55BT"
+    ]
+  },
+  {
+    "route_id": "RT0168",
+    "entry_lncr": "011668_TK_33T",
+    "exit_lncr": "011668_TK_55BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_7T",
+      "011668_TK_63T",
+      "011668_TK_58AT",
+      "011668_TK_57AT",
+      "011668_TK_55BT"
+    ]
+  },
+  {
+    "route_id": "RT0169",
+    "entry_lncr": "011668_TK_34AT",
+    "exit_lncr": "011668_TK_1T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_1T"
+    ]
+  },
+  {
+    "route_id": "RT0170",
+    "entry_lncr": "011668_TK_34AT",
+    "exit_lncr": "011668_TK_41T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_34BT",
+      "011668_TK_38BT",
+      "011668_TK_41T"
+    ]
+  },
+  {
+    "route_id": "RT0171",
+    "entry_lncr": "011668_TK_34BT",
+    "exit_lncr": "030057_TK_B3001T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_30AT",
+      "011668_TK_21AT",
+      "011668_TK_X2T",
+      "011668_TK_1CRT",
+      "030057_TK_B3001T"
+    ]
+  },
+  {
+    "route_id": "RT0172",
+    "entry_lncr": "011668_TK_34BT",
+    "exit_lncr": "011668_TK_30BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_34AT",
+      "011668_TK_30BT"
+    ]
+  },
+  {
+    "route_id": "RT0173",
+    "entry_lncr": "011668_TK_36T",
+    "exit_lncr": "011668_TK_58BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_10T",
+      "011668_TK_62T",
+      "011668_TK_58BT"
+    ]
+  },
+  {
+    "route_id": "RT0174",
+    "entry_lncr": "011668_TK_36T",
+    "exit_lncr": "011668_TK_40T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_40T"
+    ]
+  },
+  {
+    "route_id": "RT0175",
+    "entry_lncr": "011668_TK_38BT",
+    "exit_lncr": "011668_TK_34BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_34BT"
+    ]
+  },
+  {
+    "route_id": "RT0176",
+    "entry_lncr": "011668_TK_38BT",
+    "exit_lncr": "011668_TK_N29BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N38AT",
+      "011668_TK_N35T",
+      "011668_TK_N29BT"
+    ]
+  },
+  {
+    "route_id": "RT0177",
+    "entry_lncr": "011668_TK_40T",
+    "exit_lncr": "011668_TK_58BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_8T",
+      "011668_TK_66T",
+      "011668_TK_62T",
+      "011668_TK_58BT"
+    ]
+  },
+  {
+    "route_id": "RT0178",
+    "entry_lncr": "011668_TK_40T",
+    "exit_lncr": "011668_TK_58BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_9T",
+      "011668_TK_66T",
+      "011668_TK_62T",
+      "011668_TK_58BT"
+    ]
+  },
+  {
+    "route_id": "RT0179",
+    "entry_lncr": "011668_TK_41T",
+    "exit_lncr": "011668_TK_68BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_2T",
+      "011668_TK_68BT"
+    ]
+  },
+  {
+    "route_id": "RT0180",
+    "entry_lncr": "011668_TK_41T",
+    "exit_lncr": "011668_TK_N68AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_3T",
+      "011668_TK_N68AT"
+    ]
+  },
+  {
+    "route_id": "RT0181",
+    "entry_lncr": "011668_TK_51BT",
+    "exit_lncr": "011742_TK_B2212T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_DT",
+      "011742_TK_B2212T"
+    ]
+  },
+  {
+    "route_id": "RT0182",
+    "entry_lncr": "011668_TK_51BT",
+    "exit_lncr": "011668_TK_TC3647T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N51AT",
+      "011668_TK_BT",
+      "011668_TK_TC3337T",
+      "011668_TK_TC3341T",
+      "011668_TK_TC3345T",
+      "011668_TK_TC3349T",
+      "011668_TK_TC3353T",
+      "011668_TK_TC3401T",
+      "011668_TK_TC3647T"
+    ]
+  },
+  {
+    "route_id": "RT0183",
+    "entry_lncr": "011668_TK_52AT",
+    "exit_lncr": "011668_TK_55AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_52BT",
+      "011668_TK_53BT",
+      "011668_TK_55AT"
+    ]
+  },
+  {
+    "route_id": "RT0184",
+    "entry_lncr": "011668_TK_52AT",
+    "exit_lncr": "011668_TK_57AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_54BT",
+      "011668_TK_55BT",
+      "011668_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0185",
+    "entry_lncr": "011668_TK_52BT",
+    "exit_lncr": "011742_TK_B2211T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_52AT",
+      "011668_TK_Y1T",
+      "011668_TK_B2197T",
+      "011668_TK_B2199T",
+      "011668_TK_B2201T",
+      "011668_TK_B2203T",
+      "011668_TK_B2205T",
+      "011668_TK_B2207T",
+      "011668_TK_B2209T",
+      "011742_TK_B2211T"
+    ]
+  },
+  {
+    "route_id": "RT0186",
+    "entry_lncr": "011668_TK_52BT",
+    "exit_lncr": "011668_TK_FT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_FT"
+    ]
+  },
+  {
+    "route_id": "RT0187",
+    "entry_lncr": "011668_TK_53AT",
+    "exit_lncr": "011668_TK_55AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_53BT",
+      "011668_TK_55AT"
+    ]
+  },
+  {
+    "route_id": "RT0188",
+    "entry_lncr": "011668_TK_53AT",
+    "exit_lncr": "011668_TK_N61T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_56BT",
+      "011668_TK_N61T"
+    ]
+  },
+  {
+    "route_id": "RT0189",
+    "entry_lncr": "011668_TK_53BT",
+    "exit_lncr": "011668_TK_52BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_52BT"
+    ]
+  },
+  {
+    "route_id": "RT0190",
+    "entry_lncr": "011668_TK_53BT",
+    "exit_lncr": "011668_TK_51BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_53AT",
+      "011668_TK_51BT"
+    ]
+  },
+  {
+    "route_id": "RT0191",
+    "entry_lncr": "011668_TK_54BT",
+    "exit_lncr": "011742_TK_B2211T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_52AT",
+      "011668_TK_Y1T",
+      "011668_TK_B2197T",
+      "011668_TK_B2199T",
+      "011668_TK_B2201T",
+      "011668_TK_B2203T",
+      "011668_TK_B2205T",
+      "011668_TK_B2207T",
+      "011668_TK_B2209T",
+      "011742_TK_B2211T"
+    ]
+  },
+  {
+    "route_id": "RT0192",
+    "entry_lncr": "011668_TK_54BT",
+    "exit_lncr": "H10240_TK_3404BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N54AT",
+      "011668_TK_YT",
+      "011668_TK_TC3340T",
+      "011668_TK_TC3344T",
+      "011668_TK_TC3348T",
+      "011668_TK_TC3352T",
+      "011668_TK_TC3356T",
+      "011668_TK_TC3408T",
+      "011668_TK_TC4002T",
+      "H10240_TK_3404BT"
+    ]
+  },
+  {
+    "route_id": "RT0193",
+    "entry_lncr": "011668_TK_55AT",
+    "exit_lncr": "011668_TK_57AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_55BT",
+      "011668_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0194",
+    "entry_lncr": "011668_TK_55AT",
+    "exit_lncr": "011668_TK_56AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_56AT"
+    ]
+  },
+  {
+    "route_id": "RT0195",
+    "entry_lncr": "011668_TK_55BT",
+    "exit_lncr": "011668_TK_54BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_54BT"
+    ]
+  },
+  {
+    "route_id": "RT0196",
+    "entry_lncr": "011668_TK_55BT",
+    "exit_lncr": "011668_TK_53BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_55AT",
+      "011668_TK_53BT"
+    ]
+  },
+  {
+    "route_id": "RT0197",
+    "entry_lncr": "011668_TK_56AT",
+    "exit_lncr": "011668_TK_N61T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_56BT",
+      "011668_TK_N61T"
+    ]
+  },
+  {
+    "route_id": "RT0198",
+    "entry_lncr": "011668_TK_56AT",
+    "exit_lncr": "011668_TK_62T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_58BT",
+      "011668_TK_62T"
+    ]
+  },
+  {
+    "route_id": "RT0199",
+    "entry_lncr": "011668_TK_56BT",
+    "exit_lncr": "011668_TK_51BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_53AT",
+      "011668_TK_51BT"
+    ]
+  },
+  {
+    "route_id": "RT0200",
+    "entry_lncr": "011668_TK_56BT",
+    "exit_lncr": "011668_TK_53BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_56AT",
+      "011668_TK_55AT",
+      "011668_TK_53BT"
+    ]
+  },
+  {
+    "route_id": "RT0201",
+    "entry_lncr": "011668_TK_57AT",
+    "exit_lncr": "011668_TK_58AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_58AT"
+    ]
+  },
+  {
+    "route_id": "RT0202",
+    "entry_lncr": "011668_TK_57AT",
+    "exit_lncr": "011668_TK_N59T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N57BT",
+      "011668_TK_N59T"
+    ]
+  },
+  {
+    "route_id": "RT0203",
+    "entry_lncr": "011668_TK_58AT",
+    "exit_lncr": "011668_TK_62T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_58BT",
+      "011668_TK_62T"
+    ]
+  },
+  {
+    "route_id": "RT0204",
+    "entry_lncr": "011668_TK_58AT",
+    "exit_lncr": "011668_TK_63T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_63T"
+    ]
+  },
+  {
+    "route_id": "RT0205",
+    "entry_lncr": "011668_TK_58BT",
+    "exit_lncr": "011668_TK_53BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_56AT",
+      "011668_TK_55AT",
+      "011668_TK_53BT"
+    ]
+  },
+  {
+    "route_id": "RT0206",
+    "entry_lncr": "011668_TK_58BT",
+    "exit_lncr": "011668_TK_55BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_58AT",
+      "011668_TK_57AT",
+      "011668_TK_55BT"
+    ]
+  },
+  {
+    "route_id": "RT0207",
+    "entry_lncr": "011668_TK_62T",
+    "exit_lncr": "011668_TK_31BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_10T",
+      "011668_TK_36T",
+      "011668_TK_31BT"
+    ]
+  },
+  {
+    "route_id": "RT0208",
+    "entry_lncr": "011668_TK_62T",
+    "exit_lncr": "011668_TK_66T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_66T"
+    ]
+  },
+  {
+    "route_id": "RT0209",
+    "entry_lncr": "011668_TK_63T",
+    "exit_lncr": "011668_TK_25BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_6T",
+      "011668_TK_33T",
+      "011668_TK_31AT",
+      "011668_TK_29AT",
+      "011668_TK_25BT"
+    ]
+  },
+  {
+    "route_id": "RT0210",
+    "entry_lncr": "011668_TK_63T",
+    "exit_lncr": "011668_TK_25BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_7T",
+      "011668_TK_33T",
+      "011668_TK_31AT",
+      "011668_TK_29AT",
+      "011668_TK_25BT"
+    ]
+  },
+  {
+    "route_id": "RT0211",
+    "entry_lncr": "011668_TK_66T",
+    "exit_lncr": "011668_TK_31BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_8T",
+      "011668_TK_40T",
+      "011668_TK_36T",
+      "011668_TK_31BT"
+    ]
+  },
+  {
+    "route_id": "RT0212",
+    "entry_lncr": "011668_TK_66T",
+    "exit_lncr": "011668_TK_31BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_9T",
+      "011668_TK_40T",
+      "011668_TK_36T",
+      "011668_TK_31BT"
+    ]
+  },
+  {
+    "route_id": "RT0213",
+    "entry_lncr": "011668_TK_67AT",
+    "exit_lncr": "011668_TK_38BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_68BT",
+      "011668_TK_2T",
+      "011668_TK_41T",
+      "011668_TK_38BT"
+    ]
+  },
+  {
+    "route_id": "RT0214",
+    "entry_lncr": "011668_TK_67AT",
+    "exit_lncr": "011668_TK_N68AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N67BT",
+      "011668_TK_N68AT"
+    ]
+  },
+  {
+    "route_id": "RT0215",
+    "entry_lncr": "011668_TK_68BT",
+    "exit_lncr": "011668_TK_JT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_67AT",
+      "011668_TK_JT"
+    ]
+  },
+  {
+    "route_id": "RT0216",
+    "entry_lncr": "011668_TK_68BT",
+    "exit_lncr": "011668_TK_N68AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N68AT"
+    ]
+  },
+  {
+    "route_id": "RT0217",
+    "entry_lncr": "011668_TK_N21BT",
+    "exit_lncr": "030057_TK_B3001T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_21AT",
+      "011668_TK_X2T",
+      "011668_TK_1CRT",
+      "030057_TK_B3001T"
+    ]
+  },
+  {
+    "route_id": "RT0218",
+    "entry_lncr": "011668_TK_N21BT",
+    "exit_lncr": "E_T_2856B",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_AT",
+      "011621_TK_TC2918",
+      "011621_TK_TC2916",
+      "011621_TK_TC2914",
+      "011621_TK_TC2912",
+      "011621_TK_TC2910",
+      "011621_TK_U1T",
+      "011621_TK_34AT",
+      "011621_TK_TC2908",
+      "011621_TK_TC2906",
+      "011621_TK_TC2904",
+      "E_T_2902",
+      "E_T_2864",
+      "E_T_2862",
+      "E_T_2860A",
+      "E_T_2860B",
+      "E_T_2856A",
+      "E_T_2856B"
+    ]
+  },
+  {
+    "route_id": "RT0219",
+    "entry_lncr": "011668_TK_N23AT",
+    "exit_lncr": "011668_TK_26AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_23BT",
+      "011668_TK_26AT"
+    ]
+  },
+  {
+    "route_id": "RT0220",
+    "entry_lncr": "011668_TK_N23AT",
+    "exit_lncr": "011668_TK_N32T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N32T"
+    ]
+  },
+  {
+    "route_id": "RT0221",
+    "entry_lncr": "011668_TK_N24AT",
+    "exit_lncr": "011668_TK_29AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_24BT",
+      "011668_TK_25BT",
+      "011668_TK_29AT"
+    ]
+  },
+  {
+    "route_id": "RT0222",
+    "entry_lncr": "011668_TK_N24AT",
+    "exit_lncr": "011668_TK_N35T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N29BT",
+      "011668_TK_N35T"
+    ]
+  },
+  {
+    "route_id": "RT0223",
+    "entry_lncr": "011668_TK_N29BT",
+    "exit_lncr": "011668_TK_25BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_29AT",
+      "011668_TK_25BT"
+    ]
+  },
+  {
+    "route_id": "RT0224",
+    "entry_lncr": "011668_TK_N29BT",
+    "exit_lncr": "011668_TK_N21BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N24AT",
+      "011668_TK_N21BT"
+    ]
+  },
+  {
+    "route_id": "RT0225",
+    "entry_lncr": "011668_TK_N32T",
+    "exit_lncr": "011668_TK_TC3647T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_14T",
+      "011668_TK_N60T",
+      "011668_TK_N51AT",
+      "011668_TK_BT",
+      "011668_TK_TC3337T",
+      "011668_TK_TC3341T",
+      "011668_TK_TC3345T",
+      "011668_TK_TC3349T",
+      "011668_TK_TC3353T",
+      "011668_TK_TC3401T",
+      "011668_TK_TC3647T"
+    ]
+  },
+  {
+    "route_id": "RT0226",
+    "entry_lncr": "011668_TK_N32T",
+    "exit_lncr": "011668_TK_TC3647T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_15T",
+      "011668_TK_N60T",
+      "011668_TK_N51AT",
+      "011668_TK_BT",
+      "011668_TK_TC3337T",
+      "011668_TK_TC3341T",
+      "011668_TK_TC3345T",
+      "011668_TK_TC3349T",
+      "011668_TK_TC3353T",
+      "011668_TK_TC3401T",
+      "011668_TK_TC3647T"
+    ]
+  },
+  {
+    "route_id": "RT0227",
+    "entry_lncr": "011668_TK_N35T",
+    "exit_lncr": "011668_TK_N57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_5T",
+      "011668_TK_N59T",
+      "011668_TK_N57BT"
+    ]
+  },
+  {
+    "route_id": "RT0228",
+    "entry_lncr": "011668_TK_N35T",
+    "exit_lncr": "011668_TK_N38AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N38AT"
+    ]
+  },
+  {
+    "route_id": "RT0229",
+    "entry_lncr": "011668_TK_N37T",
+    "exit_lncr": "011668_TK_56BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_11T",
+      "011668_TK_N61T",
+      "011668_TK_56BT"
+    ]
+  },
+  {
+    "route_id": "RT0230",
+    "entry_lncr": "011668_TK_N37T",
+    "exit_lncr": "011668_TK_N39T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N39T"
+    ]
+  },
+  {
+    "route_id": "RT0231",
+    "entry_lncr": "011668_TK_N38AT",
+    "exit_lncr": "011668_TK_41T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_38BT",
+      "011668_TK_41T"
+    ]
+  },
+  {
+    "route_id": "RT0232",
+    "entry_lncr": "011668_TK_N38AT",
+    "exit_lncr": "011668_TK_N57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_4T",
+      "011668_TK_N59T",
+      "011668_TK_N57BT"
+    ]
+  },
+  {
+    "route_id": "RT0233",
+    "entry_lncr": "011668_TK_N39T",
+    "exit_lncr": "011668_TK_56BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_12T",
+      "011668_TK_N64T",
+      "011668_TK_N61T",
+      "011668_TK_56BT"
+    ]
+  },
+  {
+    "route_id": "RT0234",
+    "entry_lncr": "011668_TK_N39T",
+    "exit_lncr": "011668_TK_56BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_13T",
+      "011668_TK_N64T",
+      "011668_TK_N61T",
+      "011668_TK_56BT"
+    ]
+  },
+  {
+    "route_id": "RT0235",
+    "entry_lncr": "011668_TK_N51AT",
+    "exit_lncr": "011668_TK_53AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_51BT",
+      "011668_TK_53AT"
+    ]
+  },
+  {
+    "route_id": "RT0236",
+    "entry_lncr": "011668_TK_N51AT",
+    "exit_lncr": "011668_TK_N60T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N60T"
+    ]
+  },
+  {
+    "route_id": "RT0237",
+    "entry_lncr": "011668_TK_N54AT",
+    "exit_lncr": "011668_TK_57AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_54BT",
+      "011668_TK_55BT",
+      "011668_TK_57AT"
+    ]
+  },
+  {
+    "route_id": "RT0238",
+    "entry_lncr": "011668_TK_N54AT",
+    "exit_lncr": "011668_TK_N59T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N57BT",
+      "011668_TK_N59T"
+    ]
+  },
+  {
+    "route_id": "RT0239",
+    "entry_lncr": "011668_TK_N57BT",
+    "exit_lncr": "011668_TK_55BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_57AT",
+      "011668_TK_55BT"
+    ]
+  },
+  {
+    "route_id": "RT0240",
+    "entry_lncr": "011668_TK_N57BT",
+    "exit_lncr": "H10240_TK_3404BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N54AT",
+      "011668_TK_YT",
+      "011668_TK_TC3340T",
+      "011668_TK_TC3344T",
+      "011668_TK_TC3348T",
+      "011668_TK_TC3352T",
+      "011668_TK_TC3356T",
+      "011668_TK_TC3408T",
+      "011668_TK_TC4002T",
+      "H10240_TK_3404BT"
+    ]
+  },
+  {
+    "route_id": "RT0241",
+    "entry_lncr": "011668_TK_N59T",
+    "exit_lncr": "011668_TK_N29BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_4T",
+      "011668_TK_N38AT",
+      "011668_TK_N35T",
+      "011668_TK_N29BT"
+    ]
+  },
+  {
+    "route_id": "RT0242",
+    "entry_lncr": "011668_TK_N59T",
+    "exit_lncr": "011668_TK_N29BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_5T",
+      "011668_TK_N35T",
+      "011668_TK_N29BT"
+    ]
+  },
+  {
+    "route_id": "RT0243",
+    "entry_lncr": "011668_TK_N59T",
+    "exit_lncr": "011668_TK_N68AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N67BT",
+      "011668_TK_N68AT"
+    ]
+  },
+  {
+    "route_id": "RT0244",
+    "entry_lncr": "011668_TK_N60T",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_14T",
+      "011668_TK_N32T",
+      "011668_TK_N23AT",
+      "011668_TK_XT",
+      "011668_TK_TC2915T",
+      "011668_TK_TC2913T",
+      "011668_TK_TC2911T",
+      "011668_TK_TC2909T",
+      "011621_TK_D1T1",
+      "011621_TK_4ART",
+      "011621_TK_D1T",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0245",
+    "entry_lncr": "011668_TK_N60T",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_15T",
+      "011668_TK_N32T",
+      "011668_TK_N23AT",
+      "011668_TK_XT",
+      "011668_TK_TC2915T",
+      "011668_TK_TC2913T",
+      "011668_TK_TC2911T",
+      "011668_TK_TC2909T",
+      "011621_TK_D1T1",
+      "011621_TK_4ART",
+      "011621_TK_D1T",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0246",
+    "entry_lncr": "011668_TK_N61T",
+    "exit_lncr": "011668_TK_23BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_11T",
+      "011668_TK_N37T",
+      "011668_TK_26AT",
+      "011668_TK_23BT"
+    ]
+  },
+  {
+    "route_id": "RT0247",
+    "entry_lncr": "011668_TK_N61T",
+    "exit_lncr": "011668_TK_N64T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_N64T"
+    ]
+  },
+  {
+    "route_id": "RT0248",
+    "entry_lncr": "011668_TK_N64T",
+    "exit_lncr": "011668_TK_23BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_12T",
+      "011668_TK_N39T",
+      "011668_TK_N37T",
+      "011668_TK_26AT",
+      "011668_TK_23BT"
+    ]
+  },
+  {
+    "route_id": "RT0249",
+    "entry_lncr": "011668_TK_N64T",
+    "exit_lncr": "011668_TK_23BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_13T",
+      "011668_TK_N39T",
+      "011668_TK_N37T",
+      "011668_TK_26AT",
+      "011668_TK_23BT"
+    ]
+  },
+  {
+    "route_id": "RT0250",
+    "entry_lncr": "011668_TK_N67BT",
+    "exit_lncr": "011668_TK_JT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_67AT",
+      "011668_TK_JT"
+    ]
+  },
+  {
+    "route_id": "RT0251",
+    "entry_lncr": "011668_TK_N67BT",
+    "exit_lncr": "011668_TK_N57BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N59T",
+      "011668_TK_N57BT"
+    ]
+  },
+  {
+    "route_id": "RT0252",
+    "entry_lncr": "011668_TK_N68AT",
+    "exit_lncr": "011668_TK_38BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_3T",
+      "011668_TK_41T",
+      "011668_TK_38BT"
+    ]
+  },
+  {
+    "route_id": "RT0253",
+    "entry_lncr": "011668_TK_N68AT",
+    "exit_lncr": "011668_TK_38BT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_68BT",
+      "011668_TK_2T",
+      "011668_TK_41T",
+      "011668_TK_38BT"
+    ]
+  },
+  {
+    "route_id": "RT0254",
+    "entry_lncr": "011668_TK_N68AT",
+    "exit_lncr": "011668_TK_JT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_67AT",
+      "011668_TK_JT"
+    ]
+  },
+  {
+    "route_id": "RT0255",
+    "entry_lncr": "011668_TK_N68AT",
+    "exit_lncr": "011668_TK_N67BT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_N67BT"
+    ]
+  },
+  {
+    "route_id": "RT0256",
+    "entry_lncr": "011668_TK_TC3353T",
+    "exit_lncr": "011668_TK_N51AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_TC3349T",
+      "011668_TK_TC3345T",
+      "011668_TK_TC3341T",
+      "011668_TK_TC3337T",
+      "011668_TK_BT",
+      "011668_TK_N51AT"
+    ]
+  },
+  {
+    "route_id": "RT0257",
+    "entry_lncr": "011668_TK_TC3353T",
+    "exit_lncr": "E_T_3357A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3357A"
+    ]
+  },
+  {
+    "route_id": "RT0258",
+    "entry_lncr": "011668_TK_TC3356T",
+    "exit_lncr": "011668_TK_N54AT",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_TC3352T",
+      "011668_TK_TC3348T",
+      "011668_TK_TC3344T",
+      "011668_TK_TC3340T",
+      "011668_TK_YT",
+      "011668_TK_N54AT"
+    ]
+  },
+  {
+    "route_id": "RT0259",
+    "entry_lncr": "011668_TK_TC3356T",
+    "exit_lncr": "E_T_3404B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3404B"
+    ]
+  },
+  {
+    "route_id": "RT0260",
+    "entry_lncr": "011668_TK_TC3401T",
+    "exit_lncr": "011668_TK_TC3353T",
+    "direction": "UP",
+    "track_circuits": [
+      "011668_TK_TC3353T"
+    ]
+  },
+  {
+    "route_id": "RT0261",
+    "entry_lncr": "011668_TK_TC3401T",
+    "exit_lncr": "E_T_3357A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3357A"
+    ]
+  },
+  {
+    "route_id": "RT0262",
+    "entry_lncr": "011668_TK_TC3401T",
+    "exit_lncr": "E_T_3357B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3357B"
+    ]
+  },
+  {
+    "route_id": "RT0263",
+    "entry_lncr": "011668_TK_TC3401T",
+    "exit_lncr": "E_T_3401",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3401"
+    ]
+  },
+  {
+    "route_id": "RT0264",
+    "entry_lncr": "011668_TK_TC3401T",
+    "exit_lncr": "E_T_3405",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_3405"
+    ]
+  },
+  {
+    "route_id": "RT0265",
+    "entry_lncr": "E_T_0403B",
+    "exit_lncr": "E_T_0415A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0415A"
+    ]
+  },
+  {
+    "route_id": "RT0266",
+    "entry_lncr": "E_T_0403B",
+    "exit_lncr": "E_T_0430C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0430C"
+    ]
+  },
+  {
+    "route_id": "RT0267",
+    "entry_lncr": "E_T_0415A",
+    "exit_lncr": "E_T_0157",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0403B",
+      "E_T_0403A",
+      "E_T_0157"
+    ]
+  },
+  {
+    "route_id": "RT0268",
+    "entry_lncr": "E_T_0415A",
+    "exit_lncr": "E_T_0430C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0430C"
+    ]
+  },
+  {
+    "route_id": "RT0269",
+    "entry_lncr": "E_T_0415A",
+    "exit_lncr": "E_T_0433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0415B",
+      "E_T_0415C",
+      "E_T_0433A",
+      "E_T_0433B",
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0270",
+    "entry_lncr": "E_T_0415A",
+    "exit_lncr": "E_T_0417B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0417B"
+    ]
+  },
+  {
+    "route_id": "RT0271",
+    "entry_lncr": "E_T_0417B",
+    "exit_lncr": "E_T_0415A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0415A"
+    ]
+  },
+  {
+    "route_id": "RT0272",
+    "entry_lncr": "E_T_0417B",
+    "exit_lncr": "E_T_0303",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0417A",
+      "E_T_0303"
+    ]
+  },
+  {
+    "route_id": "RT0273",
+    "entry_lncr": "E_T_0417B",
+    "exit_lncr": "E_T_0433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0417C",
+      "E_T_0417D",
+      "E_T_0435A",
+      "E_T_0435B",
+      "E_T_0433B",
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0274",
+    "entry_lncr": "E_T_0417B",
+    "exit_lncr": "E_T_0417E",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0417E"
+    ]
+  },
+  {
+    "route_id": "RT0275",
+    "entry_lncr": "E_T_0417E",
+    "exit_lncr": "E_T_0433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0417F",
+      "E_T_0417G",
+      "E_T_0437A",
+      "E_T_0437B",
+      "E_T_0435B",
+      "E_T_0433B",
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0276",
+    "entry_lncr": "E_T_0417E",
+    "exit_lncr": "E_T_0433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0417H",
+      "E_T_0417J",
+      "E_T_0439",
+      "E_T_0437B",
+      "E_T_0435B",
+      "E_T_0433B",
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0277",
+    "entry_lncr": "E_T_0426B",
+    "exit_lncr": "E_T_0448A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0424",
+      "E_T_0448L",
+      "E_T_0448K",
+      "E_T_0448G",
+      "E_T_0448D",
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0278",
+    "entry_lncr": "E_T_0426B",
+    "exit_lncr": "E_T_0448A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0426A",
+      "E_T_0448J",
+      "E_T_0448H",
+      "E_T_0448G",
+      "E_T_0448D",
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0279",
+    "entry_lncr": "E_T_0428B",
+    "exit_lncr": "E_T_0302",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0420",
+      "E_T_0302"
+    ]
+  },
+  {
+    "route_id": "RT0280",
+    "entry_lncr": "E_T_0428B",
+    "exit_lncr": "E_T_0430C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0430B",
+      "E_T_0430C"
+    ]
+  },
+  {
+    "route_id": "RT0281",
+    "entry_lncr": "E_T_0428B",
+    "exit_lncr": "E_T_0426B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0426B"
+    ]
+  },
+  {
+    "route_id": "RT0282",
+    "entry_lncr": "E_T_0428B",
+    "exit_lncr": "E_T_0448A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0428A",
+      "E_T_0448F",
+      "E_T_0448E",
+      "E_T_0448D",
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0283",
+    "entry_lncr": "E_T_0430B",
+    "exit_lncr": "E_T_0428B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0428B"
+    ]
+  },
+  {
+    "route_id": "RT0284",
+    "entry_lncr": "E_T_0430B",
+    "exit_lncr": "E_T_0448A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0430A",
+      "E_T_0448C",
+      "E_T_0448B",
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0285",
+    "entry_lncr": "E_T_0430C",
+    "exit_lncr": "E_T_0157",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0403B",
+      "E_T_0403A",
+      "E_T_0157"
+    ]
+  },
+  {
+    "route_id": "RT0286",
+    "entry_lncr": "E_T_0430C",
+    "exit_lncr": "E_T_0250",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0406A",
+      "E_T_0406B",
+      "E_T_0402",
+      "E_T_0250"
+    ]
+  },
+  {
+    "route_id": "RT0287",
+    "entry_lncr": "E_T_0430C",
+    "exit_lncr": "E_T_0415A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0415A"
+    ]
+  },
+  {
+    "route_id": "RT0288",
+    "entry_lncr": "E_T_0430C",
+    "exit_lncr": "E_T_0430B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0430B"
+    ]
+  },
+  {
+    "route_id": "RT0289",
+    "entry_lncr": "E_T_0433B",
+    "exit_lncr": "E_T_0415A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0433A",
+      "E_T_0415C",
+      "E_T_0415B",
+      "E_T_0415A"
+    ]
+  },
+  {
+    "route_id": "RT0290",
+    "entry_lncr": "E_T_0433B",
+    "exit_lncr": "E_T_0435B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0435B"
+    ]
+  },
+  {
+    "route_id": "RT0291",
+    "entry_lncr": "E_T_0433C",
+    "exit_lncr": "E_T_0433B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0433B"
+    ]
+  },
+  {
+    "route_id": "RT0292",
+    "entry_lncr": "E_T_0433C",
+    "exit_lncr": "E_T_0448A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0293",
+    "entry_lncr": "E_T_0433C",
+    "exit_lncr": "E_T_1213B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0433D",
+      "E_T_0433E",
+      "E_T_0457",
+      "E_T_0603A",
+      "E_T_0603B",
+      "E_T_0611A",
+      "E_T_0611B",
+      "E_T_0623",
+      "E_T_0627",
+      "E_T_0635",
+      "E_T_0639A",
+      "E_T_0639B",
+      "E_T_0645A",
+      "E_T_0645B",
+      "E_T_0657",
+      "E_T_0801A",
+      "E_T_0801B",
+      "E_T_0805A",
+      "E_T_0805B",
+      "E_T_0811A",
+      "E_T_0811B",
+      "E_T_0815A",
+      "E_T_0815B",
+      "E_T_0821",
+      "E_T_0829",
+      "E_T_0833A",
+      "E_T_0833B",
+      "E_T_0841A",
+      "E_T_0841B",
+      "E_T_0851",
+      "E_T_0853",
+      "E_T_1203A",
+      "E_T_1203B",
+      "E_T_1203C",
+      "E_T_1213A",
+      "E_T_1213B"
+    ]
+  },
+  {
+    "route_id": "RT0294",
+    "entry_lncr": "E_T_0433C",
+    "exit_lncr": "E_T_1256C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0456B",
+      "E_T_0456A",
+      "E_T_0602",
+      "E_T_0610",
+      "E_T_0614",
+      "E_T_0626B",
+      "E_T_0626A",
+      "E_T_0630B",
+      "E_T_0630A",
+      "E_T_0638B",
+      "E_T_0638A",
+      "E_T_0644",
+      "E_T_0656",
+      "E_T_0660B",
+      "E_T_0660A",
+      "E_T_0804",
+      "E_T_0808",
+      "E_T_0814",
+      "E_T_0818",
+      "E_T_0826B",
+      "E_T_0826A",
+      "E_T_0836B",
+      "E_T_0836A",
+      "E_T_0844B",
+      "E_T_0844A",
+      "E_T_0848",
+      "E_T_0856B",
+      "E_T_0856A",
+      "E_T_0858",
+      "E_T_1202",
+      "E_T_1256D",
+      "E_T_1256C"
+    ]
+  },
+  {
+    "route_id": "RT0295",
+    "entry_lncr": "E_T_0435B",
+    "exit_lncr": "E_T_0417B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0435A",
+      "E_T_0417D",
+      "E_T_0417C",
+      "E_T_0417B"
+    ]
+  },
+  {
+    "route_id": "RT0296",
+    "entry_lncr": "E_T_0435B",
+    "exit_lncr": "E_T_0437B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0437B"
+    ]
+  },
+  {
+    "route_id": "RT0297",
+    "entry_lncr": "E_T_0437B",
+    "exit_lncr": "E_T_0417B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0437A",
+      "E_T_0417G",
+      "E_T_0417F",
+      "E_T_0417E",
+      "E_T_0417B"
+    ]
+  },
+  {
+    "route_id": "RT0298",
+    "entry_lncr": "E_T_0437B",
+    "exit_lncr": "E_T_0417B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0439",
+      "E_T_0417J",
+      "E_T_0417H",
+      "E_T_0417E",
+      "E_T_0417B"
+    ]
+  },
+  {
+    "route_id": "RT0299",
+    "entry_lncr": "E_T_0448A",
+    "exit_lncr": "E_T_0430C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448B",
+      "E_T_0448C",
+      "E_T_0430A",
+      "E_T_0430B",
+      "E_T_0430C"
+    ]
+  },
+  {
+    "route_id": "RT0300",
+    "entry_lncr": "E_T_0448A",
+    "exit_lncr": "E_T_0448D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448D"
+    ]
+  },
+  {
+    "route_id": "RT0301",
+    "entry_lncr": "E_T_0448A",
+    "exit_lncr": "E_T_0433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0302",
+    "entry_lncr": "E_T_0448A",
+    "exit_lncr": "E_T_1256C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_0456B",
+      "E_T_0456A",
+      "E_T_0602",
+      "E_T_0610",
+      "E_T_0614",
+      "E_T_0626B",
+      "E_T_0626A",
+      "E_T_0630B",
+      "E_T_0630A",
+      "E_T_0638B",
+      "E_T_0638A",
+      "E_T_0644",
+      "E_T_0656",
+      "E_T_0660B",
+      "E_T_0660A",
+      "E_T_0804",
+      "E_T_0808",
+      "E_T_0814",
+      "E_T_0818",
+      "E_T_0826B",
+      "E_T_0826A",
+      "E_T_0836B",
+      "E_T_0836A",
+      "E_T_0844B",
+      "E_T_0844A",
+      "E_T_0848",
+      "E_T_0856B",
+      "E_T_0856A",
+      "E_T_0858",
+      "E_T_1202",
+      "E_T_1256D",
+      "E_T_1256C"
+    ]
+  },
+  {
+    "route_id": "RT0303",
+    "entry_lncr": "E_T_0448D",
+    "exit_lncr": "E_T_0428B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448E",
+      "E_T_0448F",
+      "E_T_0428A",
+      "E_T_0428B"
+    ]
+  },
+  {
+    "route_id": "RT0304",
+    "entry_lncr": "E_T_0448D",
+    "exit_lncr": "E_T_0448G",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448G"
+    ]
+  },
+  {
+    "route_id": "RT0305",
+    "entry_lncr": "E_T_0448G",
+    "exit_lncr": "E_T_0428B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448H",
+      "E_T_0448J",
+      "E_T_0426A",
+      "E_T_0426B",
+      "E_T_0428B"
+    ]
+  },
+  {
+    "route_id": "RT0306",
+    "entry_lncr": "E_T_0448G",
+    "exit_lncr": "E_T_0428B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448K",
+      "E_T_0448L",
+      "E_T_0424",
+      "E_T_0426B",
+      "E_T_0428B"
+    ]
+  },
+  {
+    "route_id": "RT0307",
+    "entry_lncr": "E_T_0456B",
+    "exit_lncr": "E_T_0433C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0308",
+    "entry_lncr": "E_T_0456B",
+    "exit_lncr": "E_T_0448A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_0448A"
+    ]
+  },
+  {
+    "route_id": "RT0309",
+    "entry_lncr": "E_T_1203B",
+    "exit_lncr": "E_T_0433C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1203A",
+      "E_T_0853",
+      "E_T_0851",
+      "E_T_0841B",
+      "E_T_0841A",
+      "E_T_0833B",
+      "E_T_0833A",
+      "E_T_0829",
+      "E_T_0821",
+      "E_T_0815B",
+      "E_T_0815A",
+      "E_T_0811B",
+      "E_T_0811A",
+      "E_T_0805B",
+      "E_T_0805A",
+      "E_T_0801B",
+      "E_T_0801A",
+      "E_T_0657",
+      "E_T_0645B",
+      "E_T_0645A",
+      "E_T_0639B",
+      "E_T_0639A",
+      "E_T_0635",
+      "E_T_0627",
+      "E_T_0623",
+      "E_T_0611B",
+      "E_T_0611A",
+      "E_T_0603B",
+      "E_T_0603A",
+      "E_T_0457",
+      "E_T_0433E",
+      "E_T_0433D",
+      "E_T_0433C"
+    ]
+  },
+  {
+    "route_id": "RT0310",
+    "entry_lncr": "E_T_1203B",
+    "exit_lncr": "E_T_1205",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1205"
+    ]
+  },
+  {
+    "route_id": "RT0311",
+    "entry_lncr": "E_T_1213B",
+    "exit_lncr": "E_T_1203B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1213A",
+      "E_T_1203C",
+      "E_T_1203B"
+    ]
+  },
+  {
+    "route_id": "RT0312",
+    "entry_lncr": "E_T_1213B",
+    "exit_lncr": "E_T_0456B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1256C",
+      "E_T_1256D",
+      "E_T_1202",
+      "E_T_0858",
+      "E_T_0856A",
+      "E_T_0856B",
+      "E_T_0848",
+      "E_T_0844A",
+      "E_T_0844B",
+      "E_T_0836A",
+      "E_T_0836B",
+      "E_T_0826A",
+      "E_T_0826B",
+      "E_T_0818",
+      "E_T_0814",
+      "E_T_0808",
+      "E_T_0804",
+      "E_T_0660A",
+      "E_T_0660B",
+      "E_T_0656",
+      "E_T_0644",
+      "E_T_0638A",
+      "E_T_0638B",
+      "E_T_0630A",
+      "E_T_0630B",
+      "E_T_0626A",
+      "E_T_0626B",
+      "E_T_0614",
+      "E_T_0610",
+      "E_T_0602",
+      "E_T_0456A",
+      "E_T_0456B"
+    ]
+  },
+  {
+    "route_id": "RT0313",
+    "entry_lncr": "E_T_1213B",
+    "exit_lncr": "E_T_1603C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1213C",
+      "E_T_1213D",
+      "E_T_1257A",
+      "E_T_1257B",
+      "E_T_1403A",
+      "E_T_1403B",
+      "E_T_1407A",
+      "E_T_1407B",
+      "E_T_1415A",
+      "E_T_1415B",
+      "E_T_1421A",
+      "E_T_1421B",
+      "E_T_1425A",
+      "E_T_1425B",
+      "E_T_1603A",
+      "E_T_1603B",
+      "E_T_1603C"
+    ]
+  },
+  {
+    "route_id": "RT0314",
+    "entry_lncr": "E_T_1213B",
+    "exit_lncr": "E_T_1656C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1256B",
+      "E_T_1256A",
+      "E_T_1402B",
+      "E_T_1402A",
+      "E_T_1406",
+      "E_T_1412",
+      "E_T_1418",
+      "E_T_1420",
+      "E_T_1424",
+      "E_T_1602",
+      "E_T_1656D",
+      "E_T_1656C"
+    ]
+  },
+  {
+    "route_id": "RT0315",
+    "entry_lncr": "E_T_1256B",
+    "exit_lncr": "E_T_1213B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1213B"
+    ]
+  },
+  {
+    "route_id": "RT0316",
+    "entry_lncr": "E_T_1256B",
+    "exit_lncr": "E_T_0456B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1256C",
+      "E_T_1256D",
+      "E_T_1202",
+      "E_T_0858",
+      "E_T_0856A",
+      "E_T_0856B",
+      "E_T_0848",
+      "E_T_0844A",
+      "E_T_0844B",
+      "E_T_0836A",
+      "E_T_0836B",
+      "E_T_0826A",
+      "E_T_0826B",
+      "E_T_0818",
+      "E_T_0814",
+      "E_T_0808",
+      "E_T_0804",
+      "E_T_0660A",
+      "E_T_0660B",
+      "E_T_0656",
+      "E_T_0644",
+      "E_T_0638A",
+      "E_T_0638B",
+      "E_T_0630A",
+      "E_T_0630B",
+      "E_T_0626A",
+      "E_T_0626B",
+      "E_T_0614",
+      "E_T_0610",
+      "E_T_0602",
+      "E_T_0456A",
+      "E_T_0456B"
+    ]
+  },
+  {
+    "route_id": "RT0317",
+    "entry_lncr": "E_T_1256C",
+    "exit_lncr": "E_T_1213B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1213B"
+    ]
+  },
+  {
+    "route_id": "RT0318",
+    "entry_lncr": "E_T_1256C",
+    "exit_lncr": "E_T_1656C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1256B",
+      "E_T_1256A",
+      "E_T_1402B",
+      "E_T_1402A",
+      "E_T_1406",
+      "E_T_1412",
+      "E_T_1418",
+      "E_T_1420",
+      "E_T_1424",
+      "E_T_1602",
+      "E_T_1656D",
+      "E_T_1656C"
+    ]
+  },
+  {
+    "route_id": "RT0319",
+    "entry_lncr": "E_T_1603B",
+    "exit_lncr": "E_T_1213B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1603A",
+      "E_T_1425B",
+      "E_T_1425A",
+      "E_T_1421B",
+      "E_T_1421A",
+      "E_T_1415B",
+      "E_T_1415A",
+      "E_T_1407B",
+      "E_T_1407A",
+      "E_T_1403B",
+      "E_T_1403A",
+      "E_T_1257B",
+      "E_T_1257A",
+      "E_T_1213D",
+      "E_T_1213C",
+      "E_T_1213B"
+    ]
+  },
+  {
+    "route_id": "RT0320",
+    "entry_lncr": "E_T_1603B",
+    "exit_lncr": "E_T_1256B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1656C",
+      "E_T_1656D",
+      "E_T_1602",
+      "E_T_1424",
+      "E_T_1420",
+      "E_T_1418",
+      "E_T_1412",
+      "E_T_1406",
+      "E_T_1402A",
+      "E_T_1402B",
+      "E_T_1256A",
+      "E_T_1256B"
+    ]
+  },
+  {
+    "route_id": "RT0321",
+    "entry_lncr": "E_T_1603C",
+    "exit_lncr": "E_T_2003B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1603D",
+      "E_T_1603E",
+      "E_T_1657A",
+      "E_T_1657B",
+      "E_T_1803A",
+      "E_T_1803B",
+      "E_T_1807A",
+      "E_T_1807B",
+      "E_T_1811A",
+      "E_T_1811B",
+      "E_T_1815",
+      "E_T_1703A",
+      "E_T_1703B",
+      "E_T_1703C",
+      "E_T_1749A",
+      "E_T_1749B",
+      "E_T_1827A",
+      "E_T_1827B",
+      "E_T_1833",
+      "E_T_1837A",
+      "E_T_1837B",
+      "E_T_1845",
+      "E_T_1849",
+      "E_T_1853A",
+      "E_T_1853B",
+      "E_T_1861A",
+      "E_T_1861B",
+      "E_T_1867",
+      "E_T_2003A",
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0322",
+    "entry_lncr": "E_T_1603C",
+    "exit_lncr": "E_T_2030E",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1656B",
+      "E_T_1656A",
+      "E_T_1802B",
+      "E_T_1802A",
+      "E_T_1806B",
+      "E_T_1806A",
+      "E_T_1810B",
+      "E_T_1810A",
+      "E_T_1814B",
+      "E_T_1814A",
+      "E_T_1702B",
+      "E_T_1702A",
+      "E_T_1756D",
+      "E_T_1756C",
+      "E_T_1756B",
+      "E_T_1756A",
+      "E_T_1830B",
+      "E_T_1830A",
+      "E_T_1836B",
+      "E_T_1836A",
+      "E_T_1840B",
+      "E_T_1840A",
+      "E_T_1848B",
+      "E_T_1848A",
+      "E_T_1852B",
+      "E_T_1852A",
+      "E_T_1858B",
+      "E_T_1858A",
+      "E_T_1864",
+      "E_T_1870B",
+      "E_T_1870A",
+      "E_T_2002B",
+      "E_T_2002A",
+      "E_T_2030F",
+      "E_T_2030E"
+    ]
+  },
+  {
+    "route_id": "RT0323",
+    "entry_lncr": "E_T_1656B",
+    "exit_lncr": "E_T_1603B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1603C",
+      "E_T_1603B"
+    ]
+  },
+  {
+    "route_id": "RT0324",
+    "entry_lncr": "E_T_1656B",
+    "exit_lncr": "E_T_1256B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1656C",
+      "E_T_1656D",
+      "E_T_1602",
+      "E_T_1424",
+      "E_T_1420",
+      "E_T_1418",
+      "E_T_1412",
+      "E_T_1406",
+      "E_T_1402A",
+      "E_T_1402B",
+      "E_T_1256A",
+      "E_T_1256B"
+    ]
+  },
+  {
+    "route_id": "RT0325",
+    "entry_lncr": "E_T_1656C",
+    "exit_lncr": "E_T_1603C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1603B",
+      "E_T_1603C"
+    ]
+  },
+  {
+    "route_id": "RT0326",
+    "entry_lncr": "E_T_1656C",
+    "exit_lncr": "E_T_2030E",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_1656B",
+      "E_T_1656A",
+      "E_T_1802B",
+      "E_T_1802A",
+      "E_T_1806B",
+      "E_T_1806A",
+      "E_T_1810B",
+      "E_T_1810A",
+      "E_T_1814B",
+      "E_T_1814A",
+      "E_T_1702B",
+      "E_T_1702A",
+      "E_T_1756D",
+      "E_T_1756C",
+      "E_T_1756B",
+      "E_T_1756A",
+      "E_T_1830B",
+      "E_T_1830A",
+      "E_T_1836B",
+      "E_T_1836A",
+      "E_T_1840B",
+      "E_T_1840A",
+      "E_T_1848B",
+      "E_T_1848A",
+      "E_T_1852B",
+      "E_T_1852A",
+      "E_T_1858B",
+      "E_T_1858A",
+      "E_T_1864",
+      "E_T_1870B",
+      "E_T_1870A",
+      "E_T_2002B",
+      "E_T_2002A",
+      "E_T_2030F",
+      "E_T_2030E"
+    ]
+  },
+  {
+    "route_id": "RT0327",
+    "entry_lncr": "E_T_1703B",
+    "exit_lncr": "E_T_1603B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1703A",
+      "E_T_1815",
+      "E_T_1811B",
+      "E_T_1811A",
+      "E_T_1807B",
+      "E_T_1807A",
+      "E_T_1803B",
+      "E_T_1803A",
+      "E_T_1657B",
+      "E_T_1657A",
+      "E_T_1603E",
+      "E_T_1603D",
+      "E_T_1603C",
+      "E_T_1603B"
+    ]
+  },
+  {
+    "route_id": "RT0328",
+    "entry_lncr": "E_T_1703B",
+    "exit_lncr": "E_T_1569B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1713",
+      "E_T_1569B"
+    ]
+  },
+  {
+    "route_id": "RT0329",
+    "entry_lncr": "E_T_1756B",
+    "exit_lncr": "E_T_1656B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1756C",
+      "E_T_1756D",
+      "E_T_1702A",
+      "E_T_1702B",
+      "E_T_1814A",
+      "E_T_1814B",
+      "E_T_1810A",
+      "E_T_1810B",
+      "E_T_1806A",
+      "E_T_1806B",
+      "E_T_1802A",
+      "E_T_1802B",
+      "E_T_1656A",
+      "E_T_1656B"
+    ]
+  },
+  {
+    "route_id": "RT0330",
+    "entry_lncr": "E_T_1756B",
+    "exit_lncr": "E_T_1572A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_1756E",
+      "E_T_1756F",
+      "E_T_1572A"
+    ]
+  },
+  {
+    "route_id": "RT0331",
+    "entry_lncr": "E_T_2003B",
+    "exit_lncr": "E_T_1703B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2003A",
+      "E_T_1867",
+      "E_T_1861B",
+      "E_T_1861A",
+      "E_T_1853B",
+      "E_T_1853A",
+      "E_T_1849",
+      "E_T_1845",
+      "E_T_1837B",
+      "E_T_1837A",
+      "E_T_1833",
+      "E_T_1827B",
+      "E_T_1827A",
+      "E_T_1749B",
+      "E_T_1749A",
+      "E_T_1703C",
+      "E_T_1703B"
+    ]
+  },
+  {
+    "route_id": "RT0332",
+    "entry_lncr": "E_T_2003B",
+    "exit_lncr": "E_T_2030E",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2030E"
+    ]
+  },
+  {
+    "route_id": "RT0333",
+    "entry_lncr": "E_T_2003B",
+    "exit_lncr": "E_T_2015A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2003C",
+      "E_T_2015A"
+    ]
+  },
+  {
+    "route_id": "RT0334",
+    "entry_lncr": "E_T_2003B",
+    "exit_lncr": "E_T_2030B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2030D",
+      "E_T_2030C",
+      "E_T_2030B"
+    ]
+  },
+  {
+    "route_id": "RT0335",
+    "entry_lncr": "E_T_2015A",
+    "exit_lncr": "E_T_2033B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2015B",
+      "E_T_2015C",
+      "E_T_2033A",
+      "E_T_2033B"
+    ]
+  },
+  {
+    "route_id": "RT0336",
+    "entry_lncr": "E_T_2015A",
+    "exit_lncr": "E_T_2015E",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2015D",
+      "E_T_2015E"
+    ]
+  },
+  {
+    "route_id": "RT0337",
+    "entry_lncr": "E_T_2015E",
+    "exit_lncr": "E_T_2033B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2015F",
+      "E_T_2015G",
+      "E_T_2035A",
+      "E_T_2035B",
+      "E_T_2035C",
+      "E_T_2033B"
+    ]
+  },
+  {
+    "route_id": "RT0338",
+    "entry_lncr": "E_T_2015E",
+    "exit_lncr": "E_T_2033B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2015H",
+      "E_T_2015J",
+      "E_T_2037",
+      "E_T_2035B",
+      "E_T_2035C",
+      "E_T_2033B"
+    ]
+  },
+  {
+    "route_id": "RT0339",
+    "entry_lncr": "E_T_2028B",
+    "exit_lncr": "E_T_2056B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2026",
+      "E_T_2048J",
+      "E_T_2048H",
+      "E_T_2048E",
+      "E_T_2048D",
+      "E_T_2048A",
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0340",
+    "entry_lncr": "E_T_2028B",
+    "exit_lncr": "E_T_2056B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2028A",
+      "E_T_2048G",
+      "E_T_2048F",
+      "E_T_2048E",
+      "E_T_2048D",
+      "E_T_2048A",
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0341",
+    "entry_lncr": "E_T_2030B",
+    "exit_lncr": "E_T_2028B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2028C",
+      "E_T_2028B"
+    ]
+  },
+  {
+    "route_id": "RT0342",
+    "entry_lncr": "E_T_2030B",
+    "exit_lncr": "E_T_2056B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2030A",
+      "E_T_2048C",
+      "E_T_2048B",
+      "E_T_2048A",
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0343",
+    "entry_lncr": "E_T_2030D",
+    "exit_lncr": "E_T_2003B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0344",
+    "entry_lncr": "E_T_2030D",
+    "exit_lncr": "E_T_2030E",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2030E"
+    ]
+  },
+  {
+    "route_id": "RT0345",
+    "entry_lncr": "E_T_2030E",
+    "exit_lncr": "E_T_1756B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2030F",
+      "E_T_2002A",
+      "E_T_2002B",
+      "E_T_1870A",
+      "E_T_1870B",
+      "E_T_1864",
+      "E_T_1858A",
+      "E_T_1858B",
+      "E_T_1852A",
+      "E_T_1852B",
+      "E_T_1848A",
+      "E_T_1848B",
+      "E_T_1840A",
+      "E_T_1840B",
+      "E_T_1836A",
+      "E_T_1836B",
+      "E_T_1830A",
+      "E_T_1830B",
+      "E_T_1756A",
+      "E_T_1756B"
+    ]
+  },
+  {
+    "route_id": "RT0346",
+    "entry_lncr": "E_T_2030E",
+    "exit_lncr": "E_T_2030G",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2030G"
+    ]
+  },
+  {
+    "route_id": "RT0347",
+    "entry_lncr": "E_T_2030E",
+    "exit_lncr": "E_T_2003B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0348",
+    "entry_lncr": "E_T_2030E",
+    "exit_lncr": "E_T_2030B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2030D",
+      "E_T_2030C",
+      "E_T_2030B"
+    ]
+  },
+  {
+    "route_id": "RT0349",
+    "entry_lncr": "E_T_2033B",
+    "exit_lncr": "E_T_2003B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2033A",
+      "E_T_2015C",
+      "E_T_2015B",
+      "E_T_2015A",
+      "E_T_2003C",
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0350",
+    "entry_lncr": "E_T_2033B",
+    "exit_lncr": "E_T_2035B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2035C",
+      "E_T_2035B"
+    ]
+  },
+  {
+    "route_id": "RT0351",
+    "entry_lncr": "E_T_2033B",
+    "exit_lncr": "E_T_2403B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2033C",
+      "E_T_2033D",
+      "E_T_2053",
+      "E_T_2057A",
+      "E_T_2057B",
+      "E_T_2205A",
+      "E_T_2205B",
+      "E_T_2211",
+      "E_T_2215",
+      "E_T_2221A",
+      "E_T_2221B",
+      "E_T_2223",
+      "E_T_2227",
+      "E_T_2231A",
+      "E_T_2231B",
+      "E_T_2237A",
+      "E_T_2237B",
+      "E_T_2243A",
+      "E_T_2243B",
+      "E_T_2247A",
+      "E_T_2247B",
+      "E_T_2253",
+      "E_T_2259",
+      "E_T_2265A",
+      "E_T_2265B",
+      "E_T_2403A",
+      "E_T_2403B"
+    ]
+  },
+  {
+    "route_id": "RT0352",
+    "entry_lncr": "E_T_2033B",
+    "exit_lncr": "E_T_2056B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0353",
+    "entry_lncr": "E_T_2033C",
+    "exit_lncr": "E_T_2033B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2033B"
+    ]
+  },
+  {
+    "route_id": "RT0354",
+    "entry_lncr": "E_T_2033C",
+    "exit_lncr": "E_T_2056B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0355",
+    "entry_lncr": "E_T_2035B",
+    "exit_lncr": "E_T_2003B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2035A",
+      "E_T_2015G",
+      "E_T_2015F",
+      "E_T_2015E",
+      "E_T_2015D",
+      "E_T_2015A",
+      "E_T_2003C",
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0356",
+    "entry_lncr": "E_T_2035B",
+    "exit_lncr": "E_T_2003B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2037",
+      "E_T_2015J",
+      "E_T_2015H",
+      "E_T_2015E",
+      "E_T_2015D",
+      "E_T_2015A",
+      "E_T_2003C",
+      "E_T_2003B"
+    ]
+  },
+  {
+    "route_id": "RT0357",
+    "entry_lncr": "E_T_2048A",
+    "exit_lncr": "E_T_2030D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2048B",
+      "E_T_2048C",
+      "E_T_2030A",
+      "E_T_2030B",
+      "E_T_2030C",
+      "E_T_2030D"
+    ]
+  },
+  {
+    "route_id": "RT0358",
+    "entry_lncr": "E_T_2048A",
+    "exit_lncr": "E_T_2048E",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2048D",
+      "E_T_2048E"
+    ]
+  },
+  {
+    "route_id": "RT0359",
+    "entry_lncr": "E_T_2048E",
+    "exit_lncr": "E_T_2030D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2048F",
+      "E_T_2048G",
+      "E_T_2028A",
+      "E_T_2028B",
+      "E_T_2028C",
+      "E_T_2030B",
+      "E_T_2030C",
+      "E_T_2030D"
+    ]
+  },
+  {
+    "route_id": "RT0360",
+    "entry_lncr": "E_T_2048E",
+    "exit_lncr": "E_T_2030D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2048H",
+      "E_T_2048J",
+      "E_T_2026",
+      "E_T_2028B",
+      "E_T_2028C",
+      "E_T_2030B",
+      "E_T_2030C",
+      "E_T_2030D"
+    ]
+  },
+  {
+    "route_id": "RT0361",
+    "entry_lncr": "E_T_2056B",
+    "exit_lncr": "E_T_2033B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2033B"
+    ]
+  },
+  {
+    "route_id": "RT0362",
+    "entry_lncr": "E_T_2056B",
+    "exit_lncr": "E_T_2048A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2048A"
+    ]
+  },
+  {
+    "route_id": "RT0363",
+    "entry_lncr": "E_T_2056B",
+    "exit_lncr": "E_T_2403B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2033C",
+      "E_T_2033D",
+      "E_T_2053",
+      "E_T_2057A",
+      "E_T_2057B",
+      "E_T_2205A",
+      "E_T_2205B",
+      "E_T_2211",
+      "E_T_2215",
+      "E_T_2221A",
+      "E_T_2221B",
+      "E_T_2223",
+      "E_T_2227",
+      "E_T_2231A",
+      "E_T_2231B",
+      "E_T_2237A",
+      "E_T_2237B",
+      "E_T_2243A",
+      "E_T_2243B",
+      "E_T_2247A",
+      "E_T_2247B",
+      "E_T_2253",
+      "E_T_2259",
+      "E_T_2265A",
+      "E_T_2265B",
+      "E_T_2403A",
+      "E_T_2403B"
+    ]
+  },
+  {
+    "route_id": "RT0364",
+    "entry_lncr": "E_T_2056B",
+    "exit_lncr": "E_T_2430D",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2056A",
+      "E_T_2202",
+      "E_T_2208B",
+      "E_T_2208A",
+      "E_T_2214B",
+      "E_T_2214A",
+      "E_T_2218B",
+      "E_T_2218A",
+      "E_T_2226B",
+      "E_T_2226A",
+      "E_T_2230B",
+      "E_T_2230A",
+      "E_T_2236B",
+      "E_T_2236A",
+      "E_T_2240",
+      "E_T_2246B",
+      "E_T_2246A",
+      "E_T_2250B",
+      "E_T_2250A",
+      "E_T_2258B",
+      "E_T_2258A",
+      "E_T_2264B",
+      "E_T_2264A",
+      "E_T_2402",
+      "E_T_2406B",
+      "E_T_2406A",
+      "E_T_2430D"
+    ]
+  },
+  {
+    "route_id": "RT0365",
+    "entry_lncr": "E_T_2403B",
+    "exit_lncr": "E_T_2415A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2403C",
+      "E_T_2403D",
+      "E_T_2415A"
+    ]
+  },
+  {
+    "route_id": "RT0366",
+    "entry_lncr": "E_T_2403B",
+    "exit_lncr": "E_T_2430D",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2430D"
+    ]
+  },
+  {
+    "route_id": "RT0367",
+    "entry_lncr": "E_T_2403C",
+    "exit_lncr": "E_T_2033C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2403B",
+      "E_T_2403A",
+      "E_T_2265B",
+      "E_T_2265A",
+      "E_T_2259",
+      "E_T_2253",
+      "E_T_2247B",
+      "E_T_2247A",
+      "E_T_2243B",
+      "E_T_2243A",
+      "E_T_2237B",
+      "E_T_2237A",
+      "E_T_2231B",
+      "E_T_2231A",
+      "E_T_2227",
+      "E_T_2223",
+      "E_T_2221B",
+      "E_T_2221A",
+      "E_T_2215",
+      "E_T_2211",
+      "E_T_2205B",
+      "E_T_2205A",
+      "E_T_2057B",
+      "E_T_2057A",
+      "E_T_2053",
+      "E_T_2033D",
+      "E_T_2033C"
+    ]
+  },
+  {
+    "route_id": "RT0368",
+    "entry_lncr": "E_T_2403C",
+    "exit_lncr": "E_T_2430D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2430D"
+    ]
+  },
+  {
+    "route_id": "RT0369",
+    "entry_lncr": "E_T_2415A",
+    "exit_lncr": "E_T_2433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415B",
+      "E_T_2415C",
+      "E_T_2433A",
+      "E_T_2433B",
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0370",
+    "entry_lncr": "E_T_2415A",
+    "exit_lncr": "E_T_2415D",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415D"
+    ]
+  },
+  {
+    "route_id": "RT0371",
+    "entry_lncr": "E_T_2415D",
+    "exit_lncr": "E_T_2415E",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415E"
+    ]
+  },
+  {
+    "route_id": "RT0372",
+    "entry_lncr": "E_T_2415D",
+    "exit_lncr": "E_T_2415M",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415M"
+    ]
+  },
+  {
+    "route_id": "RT0373",
+    "entry_lncr": "E_T_2415E",
+    "exit_lncr": "E_T_2433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415F",
+      "E_T_2415G",
+      "E_T_2415H",
+      "E_T_2435A",
+      "E_T_2435B",
+      "E_T_2433B",
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0374",
+    "entry_lncr": "E_T_2415E",
+    "exit_lncr": "E_T_2437",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415J",
+      "E_T_2415K",
+      "E_T_2415L",
+      "E_T_2437"
+    ]
+  },
+  {
+    "route_id": "RT0375",
+    "entry_lncr": "E_T_2415M",
+    "exit_lncr": "E_T_2503A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415N",
+      "E_T_2415P",
+      "E_T_2415Q",
+      "E_T_2439A",
+      "E_T_2439B",
+      "E_T_2441B",
+      "E_T_2441C",
+      "E_T_2467A",
+      "E_T_2467B",
+      "E_T_2503A"
+    ]
+  },
+  {
+    "route_id": "RT0376",
+    "entry_lncr": "E_T_2415M",
+    "exit_lncr": "E_T_2503A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2415R",
+      "E_T_2415S",
+      "E_T_2441A",
+      "E_T_2441B",
+      "E_T_2441C",
+      "E_T_2467A",
+      "E_T_2467B",
+      "E_T_2503A"
+    ]
+  },
+  {
+    "route_id": "RT0377",
+    "entry_lncr": "E_T_2424B",
+    "exit_lncr": "E_T_2502B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2422",
+      "E_T_2466D",
+      "E_T_2466C",
+      "E_T_2466B",
+      "E_T_2466A",
+      "E_T_2502B"
+    ]
+  },
+  {
+    "route_id": "RT0378",
+    "entry_lncr": "E_T_2424B",
+    "exit_lncr": "E_T_2502B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2424A",
+      "E_T_2466H",
+      "E_T_2466G",
+      "E_T_2466F",
+      "E_T_2466E",
+      "E_T_2466B",
+      "E_T_2466A",
+      "E_T_2502B"
+    ]
+  },
+  {
+    "route_id": "RT0379",
+    "entry_lncr": "E_T_2428B",
+    "exit_lncr": "E_T_2448H",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2426",
+      "E_T_2448K",
+      "E_T_2448J",
+      "E_T_2448H"
+    ]
+  },
+  {
+    "route_id": "RT0380",
+    "entry_lncr": "E_T_2428B",
+    "exit_lncr": "E_T_2456C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2428A",
+      "E_T_2448G",
+      "E_T_2448F",
+      "E_T_2448E",
+      "E_T_2448D",
+      "E_T_2448A",
+      "E_T_2456C"
+    ]
+  },
+  {
+    "route_id": "RT0381",
+    "entry_lncr": "E_T_2428C",
+    "exit_lncr": "E_T_2428D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2428D"
+    ]
+  },
+  {
+    "route_id": "RT0382",
+    "entry_lncr": "E_T_2428C",
+    "exit_lncr": "E_T_2430D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2430B",
+      "E_T_2430C",
+      "E_T_2430D"
+    ]
+  },
+  {
+    "route_id": "RT0383",
+    "entry_lncr": "E_T_2428C",
+    "exit_lncr": "E_T_2424B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2424B"
+    ]
+  },
+  {
+    "route_id": "RT0384",
+    "entry_lncr": "E_T_2428C",
+    "exit_lncr": "E_T_2428B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2428B"
+    ]
+  },
+  {
+    "route_id": "RT0385",
+    "entry_lncr": "E_T_2430B",
+    "exit_lncr": "E_T_2428C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0386",
+    "entry_lncr": "E_T_2430B",
+    "exit_lncr": "E_T_2456C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2430A",
+      "E_T_2448C",
+      "E_T_2448B",
+      "E_T_2448A",
+      "E_T_2456C"
+    ]
+  },
+  {
+    "route_id": "RT0387",
+    "entry_lncr": "E_T_2430D",
+    "exit_lncr": "E_T_2033C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2403B",
+      "E_T_2403A",
+      "E_T_2265B",
+      "E_T_2265A",
+      "E_T_2259",
+      "E_T_2253",
+      "E_T_2247B",
+      "E_T_2247A",
+      "E_T_2243B",
+      "E_T_2243A",
+      "E_T_2237B",
+      "E_T_2237A",
+      "E_T_2231B",
+      "E_T_2231A",
+      "E_T_2227",
+      "E_T_2223",
+      "E_T_2221B",
+      "E_T_2221A",
+      "E_T_2215",
+      "E_T_2211",
+      "E_T_2205B",
+      "E_T_2205A",
+      "E_T_2057B",
+      "E_T_2057A",
+      "E_T_2053",
+      "E_T_2033D",
+      "E_T_2033C"
+    ]
+  },
+  {
+    "route_id": "RT0388",
+    "entry_lncr": "E_T_2430D",
+    "exit_lncr": "E_T_2056B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2406A",
+      "E_T_2406B",
+      "E_T_2402",
+      "E_T_2264A",
+      "E_T_2264B",
+      "E_T_2258A",
+      "E_T_2258B",
+      "E_T_2250A",
+      "E_T_2250B",
+      "E_T_2246A",
+      "E_T_2246B",
+      "E_T_2240",
+      "E_T_2236A",
+      "E_T_2236B",
+      "E_T_2230A",
+      "E_T_2230B",
+      "E_T_2226A",
+      "E_T_2226B",
+      "E_T_2218A",
+      "E_T_2218B",
+      "E_T_2214A",
+      "E_T_2214B",
+      "E_T_2208A",
+      "E_T_2208B",
+      "E_T_2202",
+      "E_T_2056A",
+      "E_T_2056B"
+    ]
+  },
+  {
+    "route_id": "RT0389",
+    "entry_lncr": "E_T_2430D",
+    "exit_lncr": "E_T_2415A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2403C",
+      "E_T_2403D",
+      "E_T_2415A"
+    ]
+  },
+  {
+    "route_id": "RT0390",
+    "entry_lncr": "E_T_2430D",
+    "exit_lncr": "E_T_2430B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2430C",
+      "E_T_2430B"
+    ]
+  },
+  {
+    "route_id": "RT0391",
+    "entry_lncr": "E_T_2433B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2433A",
+      "E_T_2415C",
+      "E_T_2415B",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0392",
+    "entry_lncr": "E_T_2433B",
+    "exit_lncr": "E_T_2435B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2435B"
+    ]
+  },
+  {
+    "route_id": "RT0393",
+    "entry_lncr": "E_T_2433C",
+    "exit_lncr": "E_T_2433B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2433B"
+    ]
+  },
+  {
+    "route_id": "RT0394",
+    "entry_lncr": "E_T_2433C",
+    "exit_lncr": "E_T_2448A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2456C",
+      "E_T_2448A"
+    ]
+  },
+  {
+    "route_id": "RT0395",
+    "entry_lncr": "E_T_2433C",
+    "exit_lncr": "E_T_2803B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2433D",
+      "E_T_2433E",
+      "E_T_2453A",
+      "E_T_2453B",
+      "E_T_2601A",
+      "E_T_2601B",
+      "E_T_2607A",
+      "E_T_2607B",
+      "E_T_2611A",
+      "E_T_2611B",
+      "E_T_2617",
+      "E_T_2623A",
+      "E_T_2623B",
+      "E_T_2631A",
+      "E_T_2631B",
+      "E_T_2635A",
+      "E_T_2635B",
+      "E_T_2641A",
+      "E_T_2641B",
+      "E_T_2651A",
+      "E_T_2651B",
+      "E_T_2657A",
+      "E_T_2657B",
+      "E_T_2661",
+      "E_T_2667",
+      "E_T_2803A",
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0396",
+    "entry_lncr": "E_T_2433C",
+    "exit_lncr": "E_T_2856C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2456B",
+      "E_T_2456A",
+      "E_T_2604B",
+      "E_T_2604A",
+      "E_T_2610B",
+      "E_T_2610A",
+      "E_T_2614",
+      "E_T_2620B",
+      "E_T_2620A",
+      "E_T_2630B",
+      "E_T_2630A",
+      "E_T_2634",
+      "E_T_2638",
+      "E_T_2644",
+      "E_T_2648",
+      "E_T_2656",
+      "E_T_2660",
+      "E_T_2666B",
+      "E_T_2666A",
+      "E_T_2802B",
+      "E_T_2802A",
+      "E_T_2856D",
+      "E_T_2856C"
+    ]
+  },
+  {
+    "route_id": "RT0397",
+    "entry_lncr": "E_T_2435B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2435A",
+      "E_T_2415H",
+      "E_T_2415G",
+      "E_T_2415F",
+      "E_T_2415E",
+      "E_T_2415D",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0398",
+    "entry_lncr": "E_T_2435B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2437",
+      "E_T_2415L",
+      "E_T_2415K",
+      "E_T_2415J",
+      "E_T_2415E",
+      "E_T_2415D",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0399",
+    "entry_lncr": "E_T_2437",
+    "exit_lncr": "E_T_2433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2435B",
+      "E_T_2433B",
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0400",
+    "entry_lncr": "E_T_2437",
+    "exit_lncr": "E_T_2503A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2439B",
+      "E_T_2441B",
+      "E_T_2441C",
+      "E_T_2467A",
+      "E_T_2467B",
+      "E_T_2503A"
+    ]
+  },
+  {
+    "route_id": "RT0401",
+    "entry_lncr": "E_T_2439B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2437",
+      "E_T_2415L",
+      "E_T_2415K",
+      "E_T_2415J",
+      "E_T_2415E",
+      "E_T_2415D",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0402",
+    "entry_lncr": "E_T_2439B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2439A",
+      "E_T_2415Q",
+      "E_T_2415P",
+      "E_T_2415N",
+      "E_T_2415M",
+      "E_T_2415D",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0403",
+    "entry_lncr": "E_T_2441B",
+    "exit_lncr": "E_T_2439B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2439B"
+    ]
+  },
+  {
+    "route_id": "RT0404",
+    "entry_lncr": "E_T_2441B",
+    "exit_lncr": "E_T_2403C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2441A",
+      "E_T_2415S",
+      "E_T_2415R",
+      "E_T_2415M",
+      "E_T_2415D",
+      "E_T_2415A",
+      "E_T_2403D",
+      "E_T_2403C"
+    ]
+  },
+  {
+    "route_id": "RT0405",
+    "entry_lncr": "E_T_2448A",
+    "exit_lncr": "E_T_2430D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2448B",
+      "E_T_2448C",
+      "E_T_2430A",
+      "E_T_2430B",
+      "E_T_2430C",
+      "E_T_2430D"
+    ]
+  },
+  {
+    "route_id": "RT0406",
+    "entry_lncr": "E_T_2448A",
+    "exit_lncr": "E_T_2448D",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2448D"
+    ]
+  },
+  {
+    "route_id": "RT0407",
+    "entry_lncr": "E_T_2448D",
+    "exit_lncr": "E_T_2428C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2448E",
+      "E_T_2448F",
+      "E_T_2448G",
+      "E_T_2428A",
+      "E_T_2428B",
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0408",
+    "entry_lncr": "E_T_2448D",
+    "exit_lncr": "E_T_2428C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2448H",
+      "E_T_2448J",
+      "E_T_2448K",
+      "E_T_2426",
+      "E_T_2428B",
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0409",
+    "entry_lncr": "E_T_2448H",
+    "exit_lncr": "E_T_2456C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2448D",
+      "E_T_2448A",
+      "E_T_2456C"
+    ]
+  },
+  {
+    "route_id": "RT0410",
+    "entry_lncr": "E_T_2448H",
+    "exit_lncr": "E_T_2502B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2466E",
+      "E_T_2466B",
+      "E_T_2466A",
+      "E_T_2502B"
+    ]
+  },
+  {
+    "route_id": "RT0411",
+    "entry_lncr": "E_T_2456B",
+    "exit_lncr": "E_T_2433C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0412",
+    "entry_lncr": "E_T_2456B",
+    "exit_lncr": "E_T_2448A",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2456C",
+      "E_T_2448A"
+    ]
+  },
+  {
+    "route_id": "RT0413",
+    "entry_lncr": "E_T_2456C",
+    "exit_lncr": "E_T_2433C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0414",
+    "entry_lncr": "E_T_2456C",
+    "exit_lncr": "E_T_2856C",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2456B",
+      "E_T_2456A",
+      "E_T_2604B",
+      "E_T_2604A",
+      "E_T_2610B",
+      "E_T_2610A",
+      "E_T_2614",
+      "E_T_2620B",
+      "E_T_2620A",
+      "E_T_2630B",
+      "E_T_2630A",
+      "E_T_2634",
+      "E_T_2638",
+      "E_T_2644",
+      "E_T_2648",
+      "E_T_2656",
+      "E_T_2660",
+      "E_T_2666B",
+      "E_T_2666A",
+      "E_T_2802B",
+      "E_T_2802A",
+      "E_T_2856D",
+      "E_T_2856C"
+    ]
+  },
+  {
+    "route_id": "RT0415",
+    "entry_lncr": "E_T_2466B",
+    "exit_lncr": "E_T_2428C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2466C",
+      "E_T_2466D",
+      "E_T_2422",
+      "E_T_2424B",
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0416",
+    "entry_lncr": "E_T_2466B",
+    "exit_lncr": "E_T_2466E",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2466E"
+    ]
+  },
+  {
+    "route_id": "RT0417",
+    "entry_lncr": "E_T_2466E",
+    "exit_lncr": "E_T_2428C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2448H",
+      "E_T_2448J",
+      "E_T_2448K",
+      "E_T_2426",
+      "E_T_2428B",
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0418",
+    "entry_lncr": "E_T_2466E",
+    "exit_lncr": "E_T_2428C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2466F",
+      "E_T_2466G",
+      "E_T_2466H",
+      "E_T_2424A",
+      "E_T_2424B",
+      "E_T_2428C"
+    ]
+  },
+  {
+    "route_id": "RT0419",
+    "entry_lncr": "E_T_2803B",
+    "exit_lncr": "E_T_2433C",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2803A",
+      "E_T_2667",
+      "E_T_2661",
+      "E_T_2657B",
+      "E_T_2657A",
+      "E_T_2651B",
+      "E_T_2651A",
+      "E_T_2641B",
+      "E_T_2641A",
+      "E_T_2635B",
+      "E_T_2635A",
+      "E_T_2631B",
+      "E_T_2631A",
+      "E_T_2623B",
+      "E_T_2623A",
+      "E_T_2617",
+      "E_T_2611B",
+      "E_T_2611A",
+      "E_T_2607B",
+      "E_T_2607A",
+      "E_T_2601B",
+      "E_T_2601A",
+      "E_T_2453B",
+      "E_T_2453A",
+      "E_T_2433E",
+      "E_T_2433D",
+      "E_T_2433C"
+    ]
+  },
+  {
+    "route_id": "RT0420",
+    "entry_lncr": "E_T_2803B",
+    "exit_lncr": "E_T_2456B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2856C",
+      "E_T_2856D",
+      "E_T_2802A",
+      "E_T_2802B",
+      "E_T_2666A",
+      "E_T_2666B",
+      "E_T_2660",
+      "E_T_2656",
+      "E_T_2648",
+      "E_T_2644",
+      "E_T_2638",
+      "E_T_2634",
+      "E_T_2630A",
+      "E_T_2630B",
+      "E_T_2620A",
+      "E_T_2620B",
+      "E_T_2614",
+      "E_T_2610A",
+      "E_T_2610B",
+      "E_T_2604A",
+      "E_T_2604B",
+      "E_T_2456A",
+      "E_T_2456B"
+    ]
+  },
+  {
+    "route_id": "RT0421",
+    "entry_lncr": "E_T_2803B",
+    "exit_lncr": "E_T_2863A",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2813A",
+      "E_T_2813B",
+      "E_T_2857",
+      "E_T_2859",
+      "E_T_2861",
+      "E_T_2863A"
+    ]
+  },
+  {
+    "route_id": "RT0422",
+    "entry_lncr": "E_T_2803B",
+    "exit_lncr": "011621_TK_34AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2856B",
+      "E_T_2856A",
+      "E_T_2860B",
+      "E_T_2860A",
+      "E_T_2862",
+      "E_T_2864",
+      "E_T_2902",
+      "011621_TK_TC2904",
+      "011621_TK_TC2906",
+      "011621_TK_TC2908",
+      "011621_TK_34AT"
+    ]
+  },
+  {
+    "route_id": "RT0423",
+    "entry_lncr": "E_T_2856B",
+    "exit_lncr": "E_T_2803B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0424",
+    "entry_lncr": "E_T_2856B",
+    "exit_lncr": "E_T_2456B",
+    "direction": "UP",
+    "track_circuits": [
+      "E_T_2856C",
+      "E_T_2856D",
+      "E_T_2802A",
+      "E_T_2802B",
+      "E_T_2666A",
+      "E_T_2666B",
+      "E_T_2660",
+      "E_T_2656",
+      "E_T_2648",
+      "E_T_2644",
+      "E_T_2638",
+      "E_T_2634",
+      "E_T_2630A",
+      "E_T_2630B",
+      "E_T_2620A",
+      "E_T_2620B",
+      "E_T_2614",
+      "E_T_2610A",
+      "E_T_2610B",
+      "E_T_2604A",
+      "E_T_2604B",
+      "E_T_2456A",
+      "E_T_2456B"
+    ]
+  },
+  {
+    "route_id": "RT0425",
+    "entry_lncr": "E_T_2856C",
+    "exit_lncr": "E_T_2803B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2803B"
+    ]
+  },
+  {
+    "route_id": "RT0426",
+    "entry_lncr": "E_T_2856C",
+    "exit_lncr": "011621_TK_34AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2856B",
+      "E_T_2856A",
+      "E_T_2860B",
+      "E_T_2860A",
+      "E_T_2862",
+      "E_T_2864",
+      "E_T_2902",
+      "011621_TK_TC2904",
+      "011621_TK_TC2906",
+      "011621_TK_TC2908",
+      "011621_TK_34AT"
+    ]
+  },
+  {
+    "route_id": "RT0427",
+    "entry_lncr": "E_T_2863A",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_TC2905",
+      "011621_TK_TC2907",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0428",
+    "entry_lncr": "E_T_2863A",
+    "exit_lncr": "E_T_2863B",
+    "direction": "DOWN",
+    "track_circuits": [
+      "E_T_2863B"
+    ]
+  },
+  {
+    "route_id": "RT0429",
+    "entry_lncr": "E_T_2863B",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0430",
+    "entry_lncr": "E_T_2863B",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_TC2905",
+      "011621_TK_TC2907",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0431",
+    "entry_lncr": "E_T_2863B",
+    "exit_lncr": "011621_TK_23AT",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011621_TK_TC2907",
+      "011621_TK_23AT"
+    ]
+  },
+  {
+    "route_id": "RT0432",
+    "entry_lncr": "E_T_3357A",
+    "exit_lncr": "011668_TK_TC3647T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_TC3353T",
+      "011668_TK_TC3401T",
+      "011668_TK_TC3647T"
+    ]
+  },
+  {
+    "route_id": "RT0433",
+    "entry_lncr": "E_T_3357A",
+    "exit_lncr": "011668_TK_TC3647T",
+    "direction": "DOWN",
+    "track_circuits": [
+      "011668_TK_TC3401T",
+      "011668_TK_TC3647T"
+    ]
+  }
+]

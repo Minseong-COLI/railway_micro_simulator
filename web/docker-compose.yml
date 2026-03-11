@@ -1,0 +1,15 @@
+services:
+  web:
+    build:
+      context: ..
+      dockerfile: web/Dockerfile
+    ports:
+      - "${PORT:-8000}:8000"
+    environment:
+      - PORT=8000
+    volumes:
+      # Persist incident files across restarts
+      - ../data/incidents:/app/data/incidents
+      # Persist simulation results across rebuilds
+      - ../output:/app/output
+    restart: unless-stopped
